@@ -2,7 +2,7 @@
 
 **Paquete científico reproducible, análisis prospectivo mixto, árbol divergente de decisiones y repositorio bibliográfico**
 
-- **Plataforma interactiva en línea (GitHub Pages):** https://agmelendez.github.io/ia-2030-costarica/
+- **Plataforma interactiva en línea (GitHub Pages):** https://agmelendez.github.io/ia-2030-2040-costarica/
 - **Autoría y dirección científica:** Agustín Gómez Meléndez — Centro de Investigación Observatorio del Desarrollo (CIOdD), Universidad de Costa Rica (UCR)
 - **ID de Proyecto:** `PROJ-IA-CORPUS-2026-2027` · **Versión:** `3.6.0` · **Fecha de corte:** Diciembre de 2026
 - **Licenciamiento abierto dual:**
@@ -48,8 +48,8 @@ Este repositorio articula, documenta y permite **replicar de principio a fin** l
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/agmelendez/ia-2030-costarica.git
-cd ia-2030-costarica
+git clone https://github.com/agmelendez/ia-2030-2040-costarica.git
+cd ia-2030-2040-costarica
 
 # 2. Ejecutar toda la tubería de datos, base SQLite, bibliografía, plataforma HTML5 y verificación
 python3 reproducir_todo.py
@@ -147,7 +147,7 @@ python3 04_analysis/scripts/analizar_corpus_ia.py cruce T01 T03
 El repositorio sigue la secuencia modular del estándar de investigación reproducible **CIOdD-UCR / UNED** (`01_charter/` → `07_auditoria/`), manteniendo en la raíz los artefactos compilados para GitHub Pages:
 
 ```text
-ia-2030-costarica/
+ia-2030-2040-costarica/
 ├── README.md                          # Esta guía paso a paso de reproducibilidad
 ├── reproducir_todo.py                 # Orquestador maestro (ejecuta los 9 pasos + verificación)
 ├── CITATION.cff                       # Metadatos estándar de citación académica (GitHub)
@@ -255,7 +255,7 @@ Para mantener el repositorio liviano (~11 MB, 100 % texto plano auditable) y res
 
 ### Formato APA 7.ª edición
 
-> Gómez Meléndez, A. (2026). *Costa Rica frente a la inteligencia artificial (2030–2040): Análisis prospectivo mixto e interactivo y repositorio bibliográfico* [Plataforma interactiva y conjunto de datos reproducibles, v3.6.0]. Centro de Investigación Observatorio del Desarrollo, Universidad de Costa Rica. https://agmelendez.github.io/ia-2030-costarica/
+> Gómez Meléndez, A. (2026). *Costa Rica frente a la inteligencia artificial (2030–2040): Análisis prospectivo mixto e interactivo y repositorio bibliográfico* [Plataforma interactiva y conjunto de datos reproducibles, v3.6.0]. Centro de Investigación Observatorio del Desarrollo, Universidad de Costa Rica. https://agmelendez.github.io/ia-2030-2040-costarica/
 
 ### Formato BibTeX
 
@@ -266,7 +266,7 @@ Para mantener el repositorio liviano (~11 MB, 100 % texto plano auditable) y res
   year         = {2026},
   month        = dec,
   publisher    = {Centro de Investigación Observatorio del Desarrollo (CIOdD), Universidad de Costa Rica},
-  url          = {https://agmelendez.github.io/ia-2030-costarica/},
-  note         = {Repositorio reproducible: https://github.com/agmelendez/ia-2030-costarica (Licencia dual CC BY 4.0 / MIT)}
+  url          = {https://agmelendez.github.io/ia-2030-2040-costarica/},
+  note         = {Repositorio reproducible: https://github.com/agmelendez/ia-2030-2040-costarica (Licencia dual CC BY 4.0 / MIT)}
 }
 ```
