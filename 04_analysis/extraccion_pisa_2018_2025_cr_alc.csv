@@ -1,0 +1,59 @@
+ciclo,pais_iso,pais,dominio_cod,dominio,media,ee,ic95_inf,ic95_sup,pct_bajo_L2,pct_L2_mas,pct_L5_6,n_estudiantes,coverage_index_3_pct,fuente_nota
+2018,CHL,Chile,MATH,Matemática,417.4,2.42,412.7,422.1,51.9,48.1,1.23,7621,86.8,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,CHL,Chile,READ,Lectura,452.3,2.64,447.1,457.5,31.7,68.3,2.59,7621,86.8,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,CHL,Chile,SCIE,Ciencias,443.6,2.42,438.8,448.3,35.3,64.7,1.03,7621,86.8,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,COL,Colombia,MATH,Matemática,390.9,2.99,385.1,396.8,65.4,34.6,0.52,7522,61.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,COL,Colombia,READ,Lectura,412.3,3.25,405.9,418.7,49.9,50.1,0.95,7522,61.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,COL,Colombia,SCIE,Ciencias,413.3,3.05,407.3,419.3,50.4,49.6,0.44,7522,61.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,CRI,Costa Rica,MATH,Matemática,402.3,3.29,395.9,408.8,60.0,40.0,0.32,7221,62.8,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,CRI,Costa Rica,READ,Lectura,426.5,3.42,419.8,433.2,42.0,58.0,0.63,7221,62.8,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,CRI,Costa Rica,SCIE,Ciencias,415.6,3.27,409.2,422.0,47.8,52.2,0.12,7221,62.8,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,MEX,México,MATH,Matemática,408.8,2.49,403.9,413.7,56.2,43.8,0.51,7299,66.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,MEX,México,READ,Lectura,420.5,2.75,415.1,425.9,44.7,55.3,0.77,7299,66.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,MEX,México,SCIE,Ciencias,419.2,2.58,414.1,424.3,46.8,53.2,0.25,7299,66.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,URY,Uruguay,MATH,Matemática,417.7,2.63,412.5,422.8,50.7,49.3,1.03,5263,78.0,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,URY,Uruguay,READ,Lectura,427.1,2.76,421.7,432.5,41.9,58.1,1.54,5263,78.0,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,URY,Uruguay,SCIE,Ciencias,425.8,2.47,421.0,430.7,43.9,56.1,0.71,5263,78.0,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,CHL,Chile,MATH,Matemática,411.7,2.08,407.6,415.8,55.7,44.3,0.65,6488,86.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,CHL,Chile,READ,Lectura,448.0,2.63,442.8,453.1,33.7,66.3,2.49,6488,86.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,CHL,Chile,SCIE,Ciencias,443.5,2.47,438.7,448.4,36.4,63.6,1.76,6488,86.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,COL,Colombia,MATH,Matemática,382.7,3.03,376.8,388.6,71.2,28.8,0.28,7804,72.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,COL,Colombia,READ,Lectura,408.7,3.75,401.3,416.0,51.4,48.6,1.05,7804,72.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,COL,Colombia,SCIE,Ciencias,411.1,3.28,404.7,417.6,51.4,48.6,0.68,7804,72.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,CRI,Costa Rica,MATH,Matemática,384.6,1.89,380.9,388.3,71.8,28.2,0.16,6113,77.6,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,CRI,Costa Rica,READ,Lectura,415.2,2.66,410.0,420.4,47.1,52.9,0.80,6113,77.6,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,CRI,Costa Rica,SCIE,Ciencias,411.0,2.42,406.2,415.7,50.7,49.3,0.44,6113,77.6,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,MEX,México,MATH,Matemática,395.0,2.27,390.6,399.5,65.8,34.2,0.20,6288,63.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,MEX,México,READ,Lectura,415.4,2.92,409.6,421.1,47.0,53.0,0.58,6288,63.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,MEX,México,SCIE,Ciencias,409.9,2.42,405.2,414.6,50.8,49.2,0.13,6288,63.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,URY,Uruguay,MATH,Matemática,408.7,2.02,404.7,412.7,56.5,43.5,0.96,6618,84.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,URY,Uruguay,READ,Lectura,430.4,2.41,425.6,435.1,41.1,58.9,2.07,6618,84.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2022,URY,Uruguay,SCIE,Ciencias,435.4,2.48,430.5,440.2,40.5,59.5,1.55,6618,84.5,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,CHL,Chile,MATH,Matemática,402.6,2.18,398.4,406.9,59.2,40.8,0.38,6573,94.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,CHL,Chile,READ,Lectura,435.7,2.76,430.2,441.1,38.2,61.8,1.78,6573,94.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,CHL,Chile,SCIE,Ciencias,442.4,2.50,437.5,447.3,36.7,63.3,1.36,6573,94.9,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,COL,Colombia,MATH,Matemática,380.5,2.78,375.1,386.0,71.0,29.0,0.22,7268,75.2,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,COL,Colombia,READ,Lectura,399.3,3.31,392.8,405.8,54.4,45.6,0.52,7268,75.2,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,COL,Colombia,SCIE,Ciencias,413.7,3.29,407.3,420.2,50.1,49.9,0.81,7268,75.2,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,CRI,Costa Rica,MATH,Matemática,387.1,2.25,382.7,391.5,69.5,30.5,0.12,6881,73.0,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,CRI,Costa Rica,READ,Lectura,416.0,2.76,410.6,421.4,46.8,53.2,0.67,6881,73.0,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,CRI,Costa Rica,SCIE,Ciencias,424.0,2.57,418.9,429.0,44.4,55.6,0.42,6881,73.0,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,MEX,México,MATH,Matemática,387.6,1.86,383.9,391.2,69.7,30.3,0.13,7843,69.3,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,MEX,México,READ,Lectura,407.9,2.16,403.7,412.2,50.2,49.8,0.29,7843,69.3,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,MEX,México,SCIE,Ciencias,413.6,2.00,409.6,417.5,49.6,50.4,0.22,7843,69.3,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,URY,Uruguay,MATH,Matemática,404.9,1.95,401.1,408.7,57.9,42.1,0.94,6572,76.2,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,URY,Uruguay,READ,Lectura,423.2,2.05,419.2,427.2,43.4,56.6,1.60,6572,76.2,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2025,URY,Uruguay,SCIE,Ciencias,444.5,1.82,441.0,448.1,35.8,64.2,1.53,6572,76.2,"Microdatos OCDE PISA auditados (BRR-Fay 80 réplicas, 10 valores plausibles; 45/45 medias cotejadas PASS, CIOdD-UCR 2026)"
+2018,OCDE-35,Promedio OCDE-35,MATH,Matemática,489.7,0.42,488.9,490.5,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2022,OCDE-35,Promedio OCDE-35,MATH,Matemática,474.8,0.41,474.0,475.6,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2025,OCDE-35,Promedio OCDE-35,MATH,Matemática,465.5,0.45,464.6,466.4,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2018,OCDE-35,Promedio OCDE-35,READ,Lectura,487.6,0.43,486.8,488.4,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2022,OCDE-35,Promedio OCDE-35,READ,Lectura,477.3,0.47,476.4,478.2,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2025,OCDE-35,Promedio OCDE-35,READ,Lectura,463.0,0.47,462.1,463.9,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2018,OCDE-35,Promedio OCDE-35,SCIE,Ciencias,489.2,0.42,488.4,490.0,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2022,OCDE-35,Promedio OCDE-35,SCIE,Ciencias,486.8,0.45,485.9,487.7,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2025,OCDE-35,Promedio OCDE-35,SCIE,Ciencias,483.9,0.47,483.0,484.8,,,,,,Promedio oficial OCDE-35 (OCDE PISA 2025 Vol. I Tablas I.B1.2a.36–38)
+2025,CRI,Costa Rica,LDW_CPS,Resolución computacional de problemas (Mundo Digital),452.0,,,,,,,6881,73.0,OCDE PISA 2025 Vol. I (Learning in the Digital World); brecha −48 pts frente al promedio OCDE (500)
+2025,OCDE-35,Promedio OCDE-35,LDW_CPS,Resolución computacional de problemas (Mundo Digital),500.0,,,,,,,,,Referencia oficial OCDE PISA 2025 (Learning in the Digital World = 500 puntos)
+2025,CRI,Costa Rica,GENAI_LEARN,Uso semanal o diario de IA generativa para aprender (%),50.1,,,,,,,6881,73.0,"OCDE PISA 2025 Tabla I.B1.4.53 (50,06 % suma descriptiva semanal+diario sin covarianza EE; no inferir significancia frente a OCDE)"
+2025,OCDE-35,Promedio OCDE-35,GENAI_LEARN,Uso semanal o diario de IA generativa para aprender (%),45.5,,,,,,,,,"OCDE PISA 2025 Tabla I.B1.4.53 (45,52 % promedio OCDE de uso semanal o diario de IA generativa para aprender)"

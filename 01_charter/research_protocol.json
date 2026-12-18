@@ -1,0 +1,153 @@
+{
+  "schema_version": "0.3.0",
+  "research_id": "PROJ-IA-CORPUS-2026-2027",
+  "protocol_version": "1.0.0",
+  "title": "Articulación documental, matriz temática-prospectiva y análisis comparativo de capacidades y funcionalidades de la Inteligencia Artificial (2025-2027)",
+  "context": "Proyecto de inteligencia documental y análisis comparado que integra 22 informes internacionales, regionales y técnicos sobre IA (ciclo 2025-2027) siguiendo el flujo unificado investigacion-ucr-uned (CIOdD-UCR / UNED).",
+  "motivating_proposition": "Indexar todos los documentos en una biblioteca de conocimiento, construir una matriz de temas, tópicos y escenarios entrelazados, y extraer encuestas y datos cuantitativos en una estructura que permita analizar y comparar información dentro del marco de las capacidades y funcionalidades asociadas a la IA.",
+  "research_question": "¿Cómo se articulan, entrelazan y contrastan los contenidos, escenarios prospectivos y datos empíricos de los 22 informes del corpus 2025-2027 cuando se estructuran bajo un marco unificado de capacidades y funcionalidades de la inteligencia artificial?",
+  "secondary_questions": [
+    "¿Cuál es la cobertura documental, calidad técnica de extracción y alcance geográfico, temporal y metodológico de cada informe del corpus?",
+    "¿Qué temas y tópicos se mezclan con mayor frecuencia entre informes y qué clústeres temáticos y documentos puente emergen?",
+    "¿Cómo convergen o divergen los escenarios prospectivos respecto a horizontes, fuerzas motrices y resultados esperados?",
+    "¿Qué hallazgos convergentes, brechas regionales (ALC/Costa Rica) y contradicciones muestran las encuestas, telemetrías y simulaciones bajo las 7 dimensiones de capacidades de IA?"
+  ],
+  "general_objective": "Diseñar, documentar y ejecutar una infraestructura de investigación auditable —biblioteca de conocimiento, matriz de temas y escenarios, y base de datos comparativa— para articular y comparar el corpus de 22 informes de IA (2025-2027).",
+  "specific_objectives": [
+    {
+      "objective_id": "O1",
+      "text": "Indexar los 22 informes PDF con integridad criptográfica SHA-256, extracción página por página y auditoría técnica de calidad (Manual PDF V5).",
+      "linked_hypotheses": []
+    },
+    {
+      "objective_id": "O2",
+      "text": "Codificar los 22 documentos en una matriz de 14 tópicos, una matriz de co-ocurrencia 14x14 y una matriz comparada de 13 escenarios prospectivos.",
+      "linked_hypotheses": ["H1"]
+    },
+    {
+      "objective_id": "O3",
+      "text": "Extraer indicadores cuantitativos verificados de encuestas, telemetrías, índices y simulaciones en un archivo maestro CSV/JSON y una base relacional SQLite + FTS5 bajo el marco CAP-01 a CAP-07.",
+      "linked_hypotheses": ["H2", "H3"]
+    },
+    {
+      "objective_id": "O4",
+      "text": "Sintetizar comparaciones transversales con foco en ALC/Costa Rica, preservando contradicciones, trazabilidad y declaración AID.",
+      "linked_hypotheses": ["H1", "H2", "H3"]
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H1",
+      "statement": "Los informes con componente explícito de escenarios y prospectiva exhiben mayor amplitud temática y actúan como nodos puente entre capacidades técnicas, economía/empleo y gobernanza.",
+      "expected_relationship": "Mayor conteo de tópicos sustantivos (puntaje >= 2) en informes prospectivos/integradores frente a documentos normativos o técnicos especializados.",
+      "contrast_criteria": [
+        "Comparación directa de amplitud temática en matriz_temas_topicos.csv.",
+        "Inspección de la matriz de co-ocurrencia 14x14 para verificar puentes entre T01, T02, T03, T06 y T11."
+      ],
+      "decision_rule": [
+        "Soportada si al menos 4 de los 5 informes con mayor amplitud temática integran escenarios o simulaciones prospectivas explícitas."
+      ],
+      "null_statement": "Los informes prospectivos no presentan mayor amplitud temática ni articulan dominios distintos respecto al resto del corpus."
+    },
+    {
+      "hypothesis_id": "H2",
+      "statement": "Las brechas de adopción y rendimiento proyectado de IA entre economías avanzadas y ALC/Costa Rica se concentran en complementos institucionales, tamaño empresarial (PyMEs) y formación metodológica, más que en rechazo cultural o falta de interés.",
+      "expected_relationship": "Coexistencia de alta demanda latente/interés en ALC con baja adopción en pequeñas empresas y altos déficits de protocolos y capacitación.",
+      "contrast_criteria": [
+        "Contraste de tasas de interés/demanda (DOC-14, DOC-21) frente a adopción PyME (DOC-10), ausencia de protocolos (DOC-14) y brechas de escenarios PIB (DOC-07)."
+      ],
+      "decision_rule": [
+        "Soportada si la evidencia de al menos tres fuentes independientes en ALC confirma alta demanda acompañada de brechas estructurales en PyMEs, capacitación o gobernanza."
+      ],
+      "null_statement": "El rezago de ALC se explica principalmente por rechazo cultural hacia la IA y no por brechas institucionales, formativas o de escala empresarial."
+    },
+    {
+      "hypothesis_id": "H3",
+      "statement": "El corpus exhibe tensiones sistemáticas entre el optimismo de empleadores/beneficios individuales y los riesgos colectivos, juveniles o sistémicos identificados en estudios sociales y escenarios de futuro.",
+      "expected_relationship": "Divergencia verificable entre percepciones micro/corporativas positivas y señales de alarma en desempleo esperado, erosión de habilidades, jóvenes 18-24 y escenarios disruptivos.",
+      "contrast_criteria": [
+        "Contraste explícito entre DOC-21/DOC-22 (beneficio propio y optimismo corporativo) y DOC-03/DOC-06/DOC-11/DOC-22 (perjuicio percibido en terceros, erosión de habilidades y escenarios de alta entropía)."
+      ],
+      "decision_rule": [
+        "Soportada si al menos tres pares de indicadores verificados muestran polaridades opuestas entre nivel individual/corporativo y nivel colectivo/sistémico."
+      ],
+      "null_statement": "Las distintas fuentes y niveles de análisis muestran evaluaciones homogéneas y sin tensiones sobre los impactos de la IA."
+    }
+  ],
+  "approach": "mixed",
+  "design": "Estudio documental comparativo de métodos mixtos: indexación censal de corpus controlado, codificación temática ordinal 0-3 con análisis de co-ocurrencia, síntesis comparada de escenarios y compilación estructurada de indicadores cuantitativos heterogéneos.",
+  "unit_of_analysis": "Informe técnico/científico/normativo sobre IA (nivel documento) e indicador cuantitativo o escenario trazable (nivel atómico).",
+  "population_or_corpus": "Censo completo de los 22 informes PDF del repositorio controlado '0. Reports 2026-2027 IA' (1,628 páginas; 670,128 palabras).",
+  "geographic_scope": "Global con énfasis comparativo en Estados Unidos, OCDE, América Latina y el Caribe, Iberoamérica y Costa Rica.",
+  "temporal_scope": "Publicaciones 2025-2026 (incluye ediciones 2027 publicadas diciembre 2026) con series 2004-2026 y horizontes prospectivos hasta 2032-2036+.",
+  "inclusion_criteria": [
+    "Archivo PDF completo alojado en la raíz del repositorio controlado.",
+    "Contenido sustantivo sobre IA, transformación digital, educación, prospectiva, datos, empleo, bienestar o sostenibilidad.",
+    "Capa textual extraíble y autoría institucional verificable."
+  ],
+  "exclusion_criteria": [
+    "Archivos de skills, cuadernos y plantillas en la carpeta Skills/.",
+    "Fuentes externas no verificadas fuera del repositorio controlado."
+  ],
+  "variables_or_categories": [
+    {
+      "id": "V1",
+      "name": "Cobertura temática por tópico (T01-T14)",
+      "role": "Variable de clasificación y entrelazamiento",
+      "operational_definition": "Intensidad con que cada informe trata cada uno de los 14 tópicos transversales del codebook.",
+      "measurement_or_coding": "Escala ordinal anclada 0-3 (0=Ausente, 1=Contextual, 2=Sustantivo, 3=Eje central)."
+    },
+    {
+      "id": "V2",
+      "name": "Dimensión de Capacidad y Funcionalidad de IA (CAP-01 a CAP-07)",
+      "role": "Marco analítico integrador",
+      "operational_definition": "Agrupación funcional de capacidades técnicas, económicas, laborales, empresariales, estatales, educativas y socio-ambientales de la IA.",
+      "measurement_or_coding": "Categoría nominal controlada asignada a cada indicador cuantitativo y tópico."
+    },
+    {
+      "id": "V3",
+      "name": "Estatuto epistemológico del dato",
+      "role": "Control de comparabilidad inferencial",
+      "operational_definition": "Naturaleza metodológica del indicador (encuesta, telemetría, administrativo, econométrico, simulado o índice compuesto).",
+      "measurement_or_coding": "Categoría controlada en datos_encuestas_e_indicadores_ia.csv."
+    }
+  ],
+  "sampling_or_corpus_logic": "Censo íntegro de los 22 documentos del repositorio controlado, sin muestreo documental.",
+  "techniques": [
+    "Ingesta PDF página por página con checksum SHA-256 y puntaje de calidad técnica (Manual PDF V5).",
+    "Codificación temática híbrida (escaneo léxico de densidad + verificación lectora sobre páginas primarias).",
+    "Análisis de co-ocurrencia 14x14 para identificar clústeres y documentos puente.",
+    "Extracción tabular verificada de encuestas, índices y simulaciones en SQLite + FTS5."
+  ],
+  "analysis_plan": [
+    "Auditar integridad y calidad técnica de extracción de los 22 PDFs antes del análisis sustantivo.",
+    "Construir la Biblioteca de Conocimiento y el manifiesto versionado.",
+    "Generar matrices de temas, cruces y escenarios con citas de página.",
+    "Extraer y estructurar el dataset maestro de indicadores y tablas multipaís ALC en SQLite + CSV/JSON.",
+    "Evaluar convergencias, brechas ALC/Costa Rica y contradicciones sin forzar inferencia causal."
+  ],
+  "substantive_thresholds": [
+    "Cobertura temática sustantiva definida a priori como puntaje >= 2 en escala 0-3.",
+    "Calidad técnica de extracción >= 0.80 para uso normal; alerta < 0.60; bloqueo < 0.40."
+  ],
+  "quality_criteria": [
+    "Trazabilidad completa de cada cifra a document_id, sección, pdf_page_index y printed_page_label.",
+    "Separación explícita entre evidencia observada, estimada y simulada.",
+    "Preservación de contradicciones y límites muestrales.",
+    "Declaración transparente de uso de IA (AID Framework)."
+  ],
+  "ethical_considerations": [
+    "Respetar atribución institucional, licencias abiertas (CC BY / CC BY-SA / CC BY-ND) y derechos de autor de los 22 informes.",
+    "Declarar el rol asistivo de herramientas de IA sin atribuir autoría al modelo."
+  ],
+  "limitations": [
+    "Heterogeneidad de marcos muestrales (encuestas no probabilísticas conviven con estadísticas oficiales y modelos econométricos).",
+    "Codificación temática inicial asistida por IA en una sola pasada con control léxico; pendiente validación independiente por segundo codificador humano antes de publicación arbitrada.",
+    "Ausencia de microdatos crudos propietarios; el análisis trabaja sobre cifras agregadas publicadas en los 22 informes."
+  ],
+  "approval_points": [
+    "Validación del investigador sobre la taxonomía de 14 tópicos y 7 dimensiones CAP-01 a CAP-07.",
+    "Revisión humana de puntajes temáticos y prioridades de análisis para Costa Rica/ALC.",
+    "Selección del formato de producto editorial final en 06_documentos/ (informe CIOdD, artículo o policy brief)."
+  ]
+}

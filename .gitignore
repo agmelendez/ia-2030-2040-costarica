@@ -1,0 +1,22 @@
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Archivos temporales y regenerables pesados
+*.tmp
+04_analysis/corpus_ia.sqlite
+04_analysis/corpus_ia.sqlite-wal
+04_analysis/corpus_ia.sqlite-shm
+04_analysis/corpus_ia.sqlite-journal

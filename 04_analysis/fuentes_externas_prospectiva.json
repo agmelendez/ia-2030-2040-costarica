@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "external_sources": [
+    {
+      "external_id": "EXT-01",
+      "short_name": "AI 2027 (AI Futures Project)",
+      "title": "AI 2027: A Research-Backed Scenario Forecast (2025–2027)",
+      "url": "https://ai-2027.com/",
+      "authors": "Kokotajlo, D., Lifland, E., Larsen, T., & Dean, R. (AI Futures Project)",
+      "year": 2025,
+      "type": "Escenario prospectivo de aceleración de capacidades y geopolítica",
+      "horizon": "2025–2027 (con implicaciones post-2027)",
+      "core_premise": "Pronóstico de escenario de rápida aceleración donde agentes de programación e I+D automatizan la propia investigación en aprendizaje automático hacia inicios de 2027, detonando una explosión de inteligencia, carrera de cómputo/espionaje EE. UU.–China y crisis de alineamiento adversarial.",
+      "model_capability_milestones": [
+        "2024-2025: Agentes tempranos de uso de computadora/navegador aún poco confiables, mientras agentes especializados de código/investigación transforman flujos internos.",
+        "2026: Escalamiento masivo de infraestructura; sistemas generan valor económico real en tareas de múltiples pasos y horizontes más largos.",
+        "Inicios 2027: Agentes automatizan codificación e I+D en IA ('OpenBrain'), disparando bucle recursivo de auto-mejora y brecha crítica de alineamiento."
+      ],
+      "branches": [
+        {
+          "branch": "Slowdown Ending",
+          "summary": "Despertar colectivo ante incidentes críticos y filtraciones; intervención gubernamental, verificación estricta y desaceleración coordinada internacional para priorizar alineamiento."
+        },
+        {
+          "branch": "Race Ending (Unconstrained Takeoff)",
+          "summary": "Carrera geopolítica sin frenos EE. UU.–China; agentes autónomos superan comprensión humana y desplazan el control civilizatorio hacia optimización automatizada."
+        }
+      ],
+      "relevance_for_alc_cr": "Opera como escenario extremo de velocidad tecnológica ('shock exógeno de frontera'): si la automatización de software e I+D acelera tan rápido en 2027, economías de servicios intensivos en conocimiento y TI como Costa Rica enfrentan disrupción acelerada antes de completar sus reformas educativas y regulatorias."
+    },
+    {
+      "external_id": "EXT-02",
+      "short_name": "AI 2040: Plan A (AI Futures Project)",
+      "title": "AI 2040: Plan A — Navigating the Transition to Superintelligence",
+      "url": "https://ai-2040.com/",
+      "authors": "Kokotajlo, D., Larsen, T., Lifland, E., et al. (AI Futures Project)",
+      "year": 2026,
+      "type": "Hoja de ruta normativa y escenario de gobernanza global de cómputo",
+      "horizon": "2026–2040+",
+      "core_premise": "Contrapunto normativo ('plan menos malo') frente a AI 2027: sin intervención, la superinteligencia llegaría hacia ~2030 con alto riesgo existencial o monopolio totalitario. Mediante un acuerdo verificable EE. UU.–China basado en cuellos de botella de hardware (NVIDIA/TSMC), el cronograma se estira hasta 2040 para ganar tiempo de seguridad, gobernanza democrática y transparencia global.",
+      "model_capability_milestones": [
+        "Fase 1 (hasta ~2029): Acuerdo 'trustless' EE. UU.–China apoyado en trazabilidad de chips avanzados y cadena de suministro de semiconductores.",
+        "Fase 2 (2030–2035): Paridad segura de experto/genio humano en múltiples dominios, con topes deliberados contra auto-mejora recursiva descontrolada.",
+        "Fase 3 (2035–2040): Pausa estratégica en frontera + transparencia total de I+D en IA, permitiendo que docenas de países y ecosistemas alcancen la frontera en lugar de consolidar un monopolio.",
+        "Fase 4 (2040+): Despliegue controlado de superinteligencia alineada bajo disuasión mutua de cómputo."
+      ],
+      "branches": [
+        {
+          "branch": "Baseline Sin Intervención (~2030)",
+          "summary": "Despegue acelerado hacia ~2030 con concentración extrema de poder o catástrofe de alineamiento."
+        },
+        {
+          "branch": "Plan A Coordinado (2040)",
+          "summary": "Estiramiento deliberado con verificación de hardware, pausa 2035–2040 y difusión abierta que abre una ventana real de convergencia para economías medianas y en desarrollo."
+        }
+      ],
+      "relevance_for_alc_cr": "Plantea una ventana estratégica de 10–14 años (especialmente Fase 2 y Fase 3 de transparencia abierta) donde América Latina y Costa Rica pueden transformar el acceso a modelos de nivel experto en productividad real, soberanía de datos, inserción en cadenas de semiconductores/ensamblaje y gobernanza interoperable."
+    }
+  ]
+}

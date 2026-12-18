@@ -1,0 +1,15 @@
+topic_id,topic_name,T01,T02,T03,T04,T05,T06,T07,T08,T09,T10,T11,T12,T13,T14
+T01,Escenarios y Prospectiva,11,9,10,5,8,7,6,3,6,4,10,4,8,7
+T02,Productividad y Economía,9,15,14,9,9,6,9,2,9,4,11,6,13,9
+T03,"Empleo, Trabajo y Habilidades",10,14,19,9,12,9,12,3,11,7,15,7,17,12
+T04,Adopción Empresarial y Estrategia,5,9,9,10,6,4,8,1,7,2,7,5,9,8
+T05,Gestión Pública y Estado,8,9,12,6,18,13,15,5,9,6,11,6,13,12
+T06,"Gobernanza, Ética y Regulación",7,6,9,4,13,16,11,5,7,5,11,7,9,7
+T07,"Datos, Privacidad y Calidad Estadística",6,9,12,8,15,11,17,2,9,4,9,6,13,12
+T08,Seguridad de Frontera y Riesgos Catastróficos,3,2,3,1,5,5,2,5,1,3,4,2,2,2
+T09,Educación Superior y Evaluación,6,9,11,7,9,7,9,1,14,5,8,5,12,10
+T10,"Bienestar, Percepción y Sociedad",4,4,7,2,6,5,4,3,5,8,6,4,6,5
+T11,Capacidades Agénticas y Uso Técnico,10,11,15,7,11,11,9,4,8,6,19,7,16,8
+T12,"Infraestructura, Energía y Sostenibilidad",4,6,7,5,6,7,6,2,5,4,7,10,6,4
+T13,"Medición, Índices y Encuestas Empíricas",8,13,17,9,13,9,13,2,12,6,16,6,21,13
+T14,Enfoque ALC y Brechas de Desarrollo,7,9,12,8,12,7,12,2,10,5,8,4,13,14

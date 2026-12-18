@@ -1,0 +1,31 @@
+source_id,source_class,title,institution,ST-01,ST-02,ST-03,ST-04,ST-05,ST-06,ST-07,ST-08,ST-09,ST-10,ST-11,ST-12,ST-13,ST-14,ST-15,ST-16,ST-17,ST-18,ST-19,ST-20,ST-21,ST-22,ST-23,ST-24,ST-25,ST-26,ST-27,ST-28,total_subtemas_sustantivos_ge2
+DOC-01,corpus_pdf,Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education,OECD (Higher Education Policy Team),1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,3,3,1,0,0,0,0,0,0,2
+DOC-02,corpus_pdf,Anthropic Economic Index report: Cadences,Anthropic,3,0,0,0,2,1,2,2,1,0,0,0,0,0,2,0,2,0,0,0,0,2,1,0,0,0,2,1,8
+DOC-03,corpus_pdf,Anthropic Economic Index report: Undercurrents,Anthropic,2,0,0,0,3,1,3,3,0,0,1,0,0,0,1,0,0,0,0,1,3,1,1,0,0,1,1,0,5
+DOC-04,corpus_pdf,Anthropic's Advanced AI Framework,Anthropic,0,2,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,2,3,2,0,0,0,1,0,0,0,0,4
+DOC-05,corpus_pdf,Appendix to 'Anthropic Economic Index report: Undercurrents',Anthropic,1,1,0,0,3,1,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,3
+DOC-06,corpus_pdf,"Wellbeing and AI use: a study of 2,000 Claude users",Anthropic,3,0,0,2,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,3,3,0,0,0,1,0,4
+DOC-07,corpus_pdf,De la digitalización a la inteligencia artificial: cómo transformar las promesas en productividad,Banco Interamericano de Desarrollo (BID),1,1,0,0,2,1,1,2,2,2,1,3,1,1,2,1,1,1,0,2,2,1,1,2,1,1,1,3,10
+DOC-08,corpus_pdf,"Enterprise AI Strategy, Governance and Transformation: An Executive Blueprint",ait3ch360.com (Publicación independiente ejecutiva),2,1,1,1,0,2,0,0,1,0,3,0,1,1,3,1,2,1,2,2,0,0,0,1,0,1,2,0,8
+DOC-09,corpus_pdf,Estándares Iberoamericanos sobre el uso de Datos Personales en Sistemas de Inteligencia Artificial,Red Iberoamericana de Protección de Datos (RIPD),2,0,0,0,0,0,0,0,0,0,0,1,1,0,3,0,0,0,0,2,0,0,0,0,0,0,0,0,3
+DOC-10,corpus_pdf,Adopción de la inteligencia artificial en empresas de América Latina: Análisis comparativo regional e internacional,Comisión Económica para América Latina y el Caribe (CEPAL) / BMZ-GIZ / Alianza Digital UE-ALC,0,0,0,0,1,1,0,1,2,3,0,1,1,0,0,2,1,0,0,2,1,0,0,1,0,1,1,3,5
+DOC-11,corpus_pdf,FUTURES OF AI: Scenarios Report,FuturesofAI.org / Multiverse Design (apoyo Robert Wood Johnson Foundation - CAF America),2,2,1,2,1,0,1,0,0,0,0,1,0,0,1,0,3,1,1,1,0,1,1,3,0,3,1,0,6
+DOC-12,corpus_pdf,Guía para la adopción ética de la inteligencia artificial en las Administraciones públicas,Administración General del Estado de España (Ministerio para la Transformación Digital y de la Función Pública / AESIA),1,0,0,0,0,0,0,0,1,0,0,2,1,3,1,1,0,1,0,3,0,1,0,1,1,0,1,0,3
+DOC-13,corpus_pdf,Inference Water and Energy Use,OpenAI,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,0,3,0,0,1,0,2
+DOC-14,corpus_pdf,Inteligencia artificial y prospectiva en la gestión pública de América Latina y el Caribe,Comisión Económica para América Latina y el Caribe (CEPAL) — ILPES,1,0,0,1,0,0,1,0,2,1,0,1,2,0,1,0,1,1,0,1,0,0,2,1,2,3,2,3,7
+DOC-15,corpus_pdf,OECD Statistics and Data Quality Assurance Framework,OECD,1,0,1,1,1,1,0,0,0,0,0,0,0,0,2,3,1,0,1,2,0,1,1,1,0,0,1,0,3
+DOC-16,corpus_pdf,Seis pilares para la transformación digital de la educación: Un marco común,"UNESCO (con UNICEF, Microsoft, UIT, GPE, Ericsson, Google y ProFuturo — DTC)",0,0,1,0,0,0,0,0,0,0,0,1,0,0,2,0,0,1,0,2,3,1,1,1,0,0,0,1,3
+DOC-17,corpus_pdf,The OECD.AI Index: Technical paper,OECD (Working Party on AI Governance — AIGO / AIEDT),1,1,1,0,2,2,0,0,1,1,0,1,0,1,1,3,2,0,1,1,1,1,1,1,0,1,1,1,4
+DOC-18,corpus_pdf,Una mirada sobre la educación superior en América Latina y el Caribe,UNESCO IESALC (Observatorio de Políticas de Educación Superior — HEPO),2,0,0,0,2,0,1,2,1,1,0,1,0,0,0,1,0,0,0,2,3,1,2,1,0,1,1,3,7
+DOC-19,corpus_pdf,"Recommendation on Education for Peace, Human Rights and Sustainable Development: A guide for youth by youth",UNESCO (SDG 4 Youth & Student Network),1,0,1,1,0,1,0,1,0,0,1,0,0,0,1,0,1,2,0,1,0,2,3,2,0,0,1,1,4
+DOC-20,corpus_pdf,World Development Report 2026: The Promise of Artificial Intelligence (Overview),World Bank Group,1,1,2,1,1,2,1,1,0,1,1,2,0,1,1,0,2,2,0,1,1,1,1,2,1,1,1,1,6
+DOC-21,corpus_pdf,Future of Jobs Report 2027,World Economic Forum (WEF),2,0,0,1,1,2,3,2,3,0,1,1,0,0,0,0,3,3,1,1,1,3,2,3,3,1,3,1,12
+DOC-22,corpus_pdf,What half a million people want from AI,The Anthropic Institute,1,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,1,1,2,1,1,2,0,1,0,1,2,2,4
+EXT-01,external_foresight,AI 2027: A Research-Backed Scenario Forecast (2025–2027),"Kokotajlo, D., Lifland, E., Larsen, T., & Dean, R. (AI Futures Project)",3,3,0,2,2,2,2,1,1,0,1,1,0,2,0,0,3,3,3,0,0,0,1,2,1,3,3,0,13
+EXT-02,external_foresight,AI 2040: Plan A — Navigating the Transition to Superintelligence,"Kokotajlo, D., Larsen, T., Lifland, E., et al. (AI Futures Project)",2,3,1,1,2,2,1,1,1,0,0,2,0,3,1,1,3,2,3,0,0,1,2,2,2,3,3,1,14
+CORPUS-PISA-2025,structured_corpus,"OCDE PISA 2000–2025: Costa Rica, Mundo Digital e IA Generativa",OCDE / CIOdD-UCR,0,0,0,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,3,3,0,2,0,0,3,0,3,3,8
+CORPUS-EAG-2026,structured_corpus,OCDE Education at a Glance (2009–2026) — Costa Rica y OCDE,OCDE / CIOdD-UCR,0,0,0,0,0,2,0,3,0,0,2,0,0,3,0,0,0,0,3,3,0,0,0,0,3,0,3,3,9
+CORPUS-EF-EPI-2026,structured_corpus,"EF English Proficiency Index (2011–2026) — Costa Rica, ALC y OCDE",EF Education First / CIOdD-UCR,0,0,0,0,0,2,0,3,2,0,0,0,0,3,0,0,0,0,2,0,0,0,0,0,3,0,3,3,8
+CORPUS-WEF-FOJ-2327,structured_corpus,WEF Future of Jobs (2016–2027) — Armonización Habilidades ALC,WEF / CIOdD-UCR,3,0,0,0,2,3,3,3,3,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,3,0,3,3,11
+CORPUS-AILA-CR-2026,structured_corpus,PNUD AILA Costa Rica (2026) — Encuestas Expertos y Partes Interesadas,PNUD / CIOdD-UCR,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,0,2,0,0,0,0,0,3,3,0,0,3,11
+CORPUS-GII-2026,structured_corpus,OMPI Índice Mundial de Innovación (2011–2026) — Costa Rica v2.1,OMPI / CIOdD-UCR,0,0,0,0,3,2,0,0,0,3,0,0,0,3,0,0,0,0,3,3,0,0,0,3,3,0,3,3,10

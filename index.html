@@ -89,11 +89,43 @@
   }
   .mode-btn:hover { background: rgba(255,255,255,0.15); color: #fff; }
   .mode-btn.active { background: var(--gold); color: var(--gold-ink); }
+  .bar-actions { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .gloss-open-btn {
     background: rgba(255,255,255,0.13); color: #fff; border: 1px solid rgba(255,255,255,0.32);
     padding: 7px 12px; border-radius: 8px; font-weight: 700; font-size: 0.81rem; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
   }
   .gloss-open-btn:hover { background: rgba(255,255,255,0.24); }
+  .gh-bar-link {
+    background: rgba(251, 185, 44, 0.16); color: #FFE39C; border: 1px solid rgba(251, 185, 44, 0.55);
+    padding: 7px 12px; border-radius: 8px; font-weight: 700; font-size: 0.81rem;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s;
+  }
+  .gh-bar-link:hover { background: var(--gold); color: var(--gold-ink); }
+  .repro-banner {
+    margin-top: 20px; padding: 20px 24px; border-radius: 16px;
+    background: linear-gradient(135deg, #F4F8FF 0%, #FFFFFF 60%, #FFFDF5 100%);
+    border: 1.5px solid #C7D8F2; box-shadow: 0 4px 16px rgba(7, 38, 110, 0.06);
+  }
+  .repro-banner h3 { margin: 4px 0 8px; color: var(--navy); font-size: 1.12rem; }
+  .repro-banner p { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.9rem; }
+  .repro-cmd {
+    background: #0B1936; color: #E8F1FF; padding: 11px 14px; border-radius: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.81rem; overflow-x: auto; margin: 10px 0 14px;
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .repro-links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .repro-btn-main {
+    background: var(--navy); color: #fff; text-decoration: none; font-weight: 700;
+    font-size: 0.84rem; padding: 9px 15px; border-radius: 9px; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .repro-btn-main:hover { background: var(--cobalt); }
+  .repro-btn-sec {
+    background: #fff; color: var(--navy); border: 1.5px solid #B7CBEB; text-decoration: none; font-weight: 700;
+    font-size: 0.83rem; padding: 8px 13px; border-radius: 9px; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .repro-btn-sec:hover { background: var(--blue-bg); border-color: var(--cobalt); }
 
   /* Subnav + Reading Density Toggle */
   .subnav {
@@ -662,7 +694,10 @@
       <button type="button" class="mode-btn" id="btnModeProsp" role="tab" aria-selected="false">🇨🇷 Prospectiva Costa Rica (2030–2040)</button>
       <button type="button" class="mode-btn" id="btnModeRepo" role="tab" aria-selected="false">📚 Repositorio (28 Fuentes)</button>
     </div>
-    <button type="button" class="gloss-open-btn" id="openGlossaryBtn">📖 Glosario (48)</button>
+    <div class="bar-actions">
+      <a class="gh-bar-link" href="https://github.com/agmelendez/ia-2030-costarica" target="_blank" rel="noopener" title="Abrir repositorio en GitHub para clonar, descargar datos CSV y replicar cálculos en Python">💻 GitHub · Clonar ↗</a>
+      <button type="button" class="gloss-open-btn" id="openGlossaryBtn">📖 Glosario (48)</button>
+    </div>
   </div>
 </header>
 
@@ -1124,6 +1159,7 @@
         <button type="button" class="hero-btn-primary" data-jump-view="prospectiva" data-jump-sec="fase-arbol" data-jump-tree="map">🇨🇷 Ir al Análisis Prospectivo de Costa Rica →</button>
         <button type="button" class="hero-btn-sec" data-jump-view="prospectiva" data-jump-sec="fase-simulador">🎛 Abrir Simulador 2030–2040</button>
         <button type="button" class="hero-btn-sec" data-jump-view="repositorio" data-jump-sec="">📚 Explorar Repositorio (28 Fuentes)</button>
+        <a class="hero-btn-sec" href="https://github.com/agmelendez/ia-2030-costarica" target="_blank" rel="noopener" style="text-decoration:none;border-color:rgba(251,185,44,0.65);color:#FFE8AE;">💻 GitHub · Clonar y Descargar Datos ↗</a>
       </div>
       <div class="stat-pill-row">
         <span class="stat-pill"><strong>28</strong> fuentes catalogadas</span>
@@ -1474,6 +1510,22 @@
           <span class="lc-title">📚 Repositorio Bibliográfico (28 Fuentes)</span>
           <span class="lc-desc">Busque los 22 PDFs, 6 acervos, microdatos OCDE GES-AI (62 países) y 28 subtemas.</span>
         </button>
+      </div>
+
+      <div class="repro-banner" id="inicio-reproducibilidad">
+        <span class="brand-pill">Ciencia Abierta y Reproducibilidad · GitHub</span>
+        <h3>Clonar el repositorio, descargar los datos CSV y replicar todos los resultados paso a paso</h3>
+        <p>
+          Todo el paquete científico —protocolo (<code>01_charter/</code>), bibliografía APA 7 y BibTeX (<code>02_corpus/</code>), matrices de evidencia (<code>03_evidence/</code>), <strong>25 archivos CSV procesados y 11 scripts en Python 3 estándar</strong> sin dependencias externas (<code>04_analysis/</code>), bitácora de IA (<code>05_ia_registro/</code>) y auditoría (<code>07_auditoria/</code>)— está disponible públicamente en GitHub para inspección, descarga y replicación completa en un solo comando:
+        </p>
+        <div class="repro-cmd">git clone https://github.com/agmelendez/ia-2030-costarica.git &amp;&amp; cd ia-2030-costarica &amp;&amp; python3 reproducir_todo.py</div>
+        <div class="repro-links">
+          <a class="repro-btn-main" href="https://github.com/agmelendez/ia-2030-costarica" target="_blank" rel="noopener">💻 Ir al Repositorio en GitHub ↗</a>
+          <a class="repro-btn-sec" href="https://github.com/agmelendez/ia-2030-costarica/archive/refs/heads/main.zip" target="_blank" rel="noopener">⬇ Descargar proyecto completo (.ZIP)</a>
+          <a class="repro-btn-sec" href="https://github.com/agmelendez/ia-2030-costarica#3-gu%C3%ADa-paso-a-paso-para-clonar-y-replicar-los-resultados" target="_blank" rel="noopener">📋 Guía paso a paso (README) ↗</a>
+          <a class="repro-btn-sec" href="https://github.com/agmelendez/ia-2030-costarica/blob/main/02_corpus/referencias_proyecto.bib" target="_blank" rel="noopener">📎 Bibliografía BibTeX (.bib) ↗</a>
+          <a class="repro-btn-sec" href="https://github.com/agmelendez/ia-2030-costarica/tree/main/04_analysis" target="_blank" rel="noopener">📊 Carpeta CSV y Scripts Python ↗</a>
+        </div>
       </div>
     </section>
 

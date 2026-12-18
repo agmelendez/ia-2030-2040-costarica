@@ -1,0 +1,10 @@
+﻿componente,subcomponente,indicadores_y_fuentes,document_id,pdf_page
+C1: AI Research & Development,AI research output,High-quality AI research publications (Scopus/Elsevier & OpenAlex),DOC-17,17
+C1: AI Research & Development,AI innovations,"AI patent applications (OECD, 2-year lag)",DOC-17,17
+C1: AI Research & Development,AI model development,Number of AI models developed (AIKoD) & Large-scale AI models (Epoch AI),DOC-17,17
+C2: AI Enabling Infrastructure,Accessibility,Fibre connections per 100 inhabitants & Fixed broadband >100Mbps share,DOC-17,18
+C2: AI Enabling Infrastructure,Data,"Open datasets by language (Hugging Face), HVD availability/accessibility (OURdata), Open data strategy",DOC-17,18
+C2: AI Enabling Infrastructure,Compute infrastructure,"TOP500 supercomputer capacity, Cloud strategic approach, GPU clusters (Epoch AI)",DOC-17,18
+C3: AI Policy Environment,Government use / Investment / Governance,"Gov AI adoption, VC investment in AI startups, AI national strategy, AI sandboxes, AISI network membership",DOC-17,18
+C4: Jobs and Skills,Skill attraction / Skill supply / Knowledge,"Net AI talent migration (LinkedIn), AI skills supply, High-impact GitHub AI repos (53,427 repos)",DOC-17,19
+C5: International Co-operation,Initiatives / Standards / Research collab,"Legally binding & voluntary multilateral AI initiatives (9 tracked incl. Montevideo/Santiago/Cartagena), Cross-country AI papers, ISO/IEC JTC 1/SC 42 participation",DOC-17,20

@@ -1,0 +1,25 @@
+﻿dimension,categoria,n_muestra,n_efectivo_kish,q1_conoce_ia_pct,q2_uso_genai_total_pct,q3_1_uso_trabajo_ocupados_pct,q3_2_uso_personal_pct,q5_uso_trabajo_semanal_plus_pct,q8_ayuda_principal_o_ambas_pct,q6_entusiasmado_pct,q6_preocupado_pct,q15_1_5a_mejora_trabajo_pct,q15_2_5a_mejora_ingresos_pct,q15_4_5a_empeora_mundo_pct
+Total Costa Rica,"Total nacional (n=1,000)",1000,251.8,95.33,79.85,53.17,73.3,71.43,69.91,67.43,20.37,65.68,49.83,15.04
+Edad,18–24 años,169,52.9,96.83,86.14,38.1,82.13,76.88,68.37,62.03,22.71,63.94,34.58,23.21
+Edad,25–34 años,186,58.4,93.01,82.97,58.74,79.13,71.73,54.25,74.82,18.15,62.7,48.79,26.12
+Edad,35–44 años,216,80.9,95.52,79.05,50.95,67.67,69.32,61.42,65.2,15.01,49.76,39.53,15.83
+Edad,45–54 años,190,67.2,97.08,71.56,61.91,63.0,71.24,76.31,63.86,20.46,62.05,47.65,12.26
+Edad,55+ años,239,52.4,95.01,79.03,53.43,73.5,71.76,85.56,69.03,23.4,78.5,64.2,6.53
+Género,Man,461,100.2,96.73,77.46,51.89,70.53,73.89,71.34,68.56,23.59,68.4,58.79,12.34
+Género,Woman,539,161.1,94.04,82.04,54.76,75.84,68.55,68.25,66.37,17.33,63.12,41.39,17.6
+Nivel educativo,Bachelor's degree or higher (ISCED 6-8),338,148.6,92.64,85.05,58.03,79.7,81.63,65.44,80.83,12.31,79.39,50.97,11.84
+Nivel educativo,Below upper secondary (ISCED 0-2),147,90.7,96.28,74.7,43.08,66.01,62.82,73.69,59.56,23.99,62.11,46.79,14.61
+Nivel educativo,Upper secondary through short-cycle tertiary (ISCED 3-5),515,291.2,94.99,87.56,67.24,84.82,73.68,68.92,76.19,17.5,64.92,55.74,17.98
+Tipo de ocupación (Collar),Blue collar,294,113.4,96.19,80.28,46.7,72.54,61.54,79.91,69.56,16.6,53.47,50.41,15.48
+Tipo de ocupación (Collar),White collar,369,137.9,94.46,82.93,61.0,79.7,80.57,60.66,69.8,23.59,72.7,50.45,9.75
+Grupo ocupacional,"Agriculture, fishing and forestry",15,8.0,86.85,80.88,56.04,80.88,86.03,93.88,69.71,30.29,60.7,60.87,27.53
+Grupo ocupacional,Clerical and office,139,77.8,96.24,94.12,76.53,90.83,82.98,57.5,71.22,21.9,76.48,54.1,9.87
+Grupo ocupacional,Management,89,38.1,92.42,90.15,55.3,87.17,87.36,63.63,83.12,14.34,76.2,58.58,12.74
+Grupo ocupacional,Manual workers and trades,46,18.4,97.77,63.13,31.78,55.63,69.1,76.99,84.05,8.88,67.53,59.82,20.01
+Grupo ocupacional,Other work,98,39.5,95.17,80.64,55.53,62.41,56.03,88.72,58.46,22.93,56.73,45.02,6.99
+Grupo ocupacional,Professional and technical,156,66.1,96.38,85.3,60.23,81.76,73.9,71.75,74.39,14.33,65.11,54.32,18.87
+Grupo ocupacional,Sales and services,120,47.3,96.27,77.8,43.02,77.8,62.71,56.26,62.27,25.2,48.81,40.87,9.65
+Zona de residencia,Don't know,19,10.6,97.46,65.26,42.06,40.95,84.17,84.17,49.37,2.99,32.2,37.57,32.69
+Zona de residencia,Rural,230,66.4,91.55,78.74,50.22,73.84,71.84,72.69,61.69,23.37,67.83,51.1,15.51
+Zona de residencia,Suburban/town/semi-urban,142,28.0,95.58,88.53,53.91,85.84,71.62,66.81,82.54,12.08,73.05,63.31,14.38
+Zona de residencia,Urban,609,150.8,97.22,79.21,54.51,71.85,71.0,69.32,67.88,21.76,64.75,46.7,13.94

@@ -1,0 +1,16 @@
+dim_id,dimension,estado_posible,descripcion_operativa
+D1,Trayectoria global de modelos y cómputo (Exógena),A: AI-2027 Carrera Cerrada (Oligopolio),"Modelos frontera propietarios altamente concentrados, automatización rápida de I+D, altos costos API/licencias, presión inmediata sobre servicios exportables."
+D1,Trayectoria global de modelos y cómputo (Exógena),B: AI-2040 Plan A (Gobernanza y Pausa Verificable),Acuerdo de cómputo y techos temporales 2030-2035 con transparencia abierta 2035-2040; ventana de convergencia institucional y técnica para países de ingreso medio.
+D1,Trayectoria global de modelos y cómputo (Exógena),C: Small AI Abierta y Eficiente (WDR / Open Weights),Difusión acelerada de modelos pequeños/destilados en español ejecutables localmente a bajo costo; reduce dependencia de hiperescaladores.
+D2,Alfabetización IA y habilidades digitales (CR),A: Inercia rezagada,"Habilidades computacionales estancadas (~23/100), sin currículo IA temprano, capacitación laboral insuficiente (barrera >35%)."
+D2,Alfabetización IA y habilidades digitales (CR),B: Capacitación dual focalizada,"Reskilling concentrado en zonas francas, sector TIC y universidades urbanas; periferia y microempresas rezagadas."
+D2,Alfabetización IA y habilidades digitales (CR),C: Pacto nacional de alfabetización IA y habilidades,Currículo IA MEP + reconversión masiva INA/universidades + acceso a equipamiento productivo en Q1-Q3 y regiones periféricas.
+D3,Equipamiento y conectividad productiva (CR),A: Conectividad móvil sin computadora,Internet >90% pero T2 (sin PC) >40% y brecha Q5-Q1 en computadora >55 pp; consumo pasivo/social domina.
+D3,Equipamiento y conectividad productiva (CR),B: Cierre selectivo de fibra y dispositivos,Fibra óptica supera 75% y programas FONATEL/educativos elevan tenencia productiva (PC/estación trabajo) sobre 65%.
+D4,Adopción empresarial y tejido PyME (CR),A: IA en la sombra sin integración,Uso individual alto (>80%) pero adopción empresarial formal <15% (pequeñas <10%); 69% microempresas sin contabilidad.
+D4,Adopción empresarial y tejido PyME (CR),B: Adopción en enclave (Zonas Francas y grandes),"Grandes empresas (>50%) y multinacionales integran agentes IA; pequeñas locales rezagadas (<14%), profundizando dualidad."
+D4,Adopción empresarial y tejido PyME (CR),C: Ecosistema PyME digitalizado y formalizado,"Contabilidad digital, avales + kits Small AI en español y extensión tecnológica elevan adopción PyME >25% (2030) y >42% (2040)."
+D5,"Gobernanza pública, CTI e I+D (CR)",A: Fragmentación sin protocolos y baja I+D,I+D/PIB estancado ~0.29%-0.35%; Estado con uso ad hoc sin trazabilidad; baja confianza en privacidad (<35%).
+D5,"Gobernanza pública, CTI e I+D (CR)","B: Estado inteligente, protocolos y salto CTI","Ley/gobernanza ética verificable, trazabilidad de algoritmos públicos, sandbox regulatorio y senda I+D/PIB hacia 0.8%-1.2%."
+D6,Dinámica laboral y absorción (CR),A: Polarización y desplazamiento silencioso,Desaceleración de empleo en multinacionales + automatización de entrada junior; informalidad >36% y brecha territorial ampliada.
+D6,Dinámica laboral y absorción (CR),B: Complementariedad humana-IA y reconversión,"IA aumenta productividad en 24-28% de ocupaciones expuestas (IRCU-C/O), protege empleo junior y formaliza servicios locales."

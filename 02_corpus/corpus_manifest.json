@@ -1,0 +1,1112 @@
+{
+  "schema_version": "0.3.0",
+  "corpus_id": "CORPUS-IA-REPORTS-2026-2027",
+  "manifest_version": "1.1.0",
+  "created_at": "2026-12-17T09:08:39-06:00",
+  "unit_of_analysis": "Informe técnico, reporte empírico, estudio prospectivo o marco normativo-estratégico sobre inteligencia artificial (ciclo 2025-2027).",
+  "inclusion_criteria": [
+    "Documento PDF completo presente en el repositorio controlado '0. Reports 2026-2027 IA'.",
+    "Contenido sustantivo sobre IA, transformación digital, educación, prospectiva, gobernanza, datos, empleo, bienestar o sostenibilidad.",
+    "Procedencia institucional y capa textual verificables."
+  ],
+  "exclusion_criteria": [
+    "Archivos de skills, plantillas o cuadernos técnicos ubicados en la carpeta 'Skills/' (tratados como infraestructura metodológica, no como unidad empírica del corpus).",
+    "Resúmenes externos no verificados fuera del repositorio controlado."
+  ],
+  "intended_periods": [
+    "2025",
+    "2026",
+    "2027 (proyecciones hasta 2032-2036+)"
+  ],
+  "observed_periods": [
+    "2025 (1 doc)",
+    "2026 (21 docs; incluye ediciones 2027 publicadas dic 2026)"
+  ],
+  "missing_periods": [],
+  "corpus_totals": {
+    "document_count": 22,
+    "total_pages": 1628,
+    "total_words": 670128,
+    "mean_extraction_quality": 0.929,
+    "spanish_docs": 7,
+    "english_docs": 15
+  },
+  "documents": [
+    "DOC-01",
+    "DOC-02",
+    "DOC-03",
+    "DOC-04",
+    "DOC-05",
+    "DOC-06",
+    "DOC-07",
+    "DOC-08",
+    "DOC-09",
+    "DOC-10",
+    "DOC-11",
+    "DOC-12",
+    "DOC-13",
+    "DOC-14",
+    "DOC-15",
+    "DOC-16",
+    "DOC-17",
+    "DOC-18",
+    "DOC-19",
+    "DOC-20",
+    "DOC-21",
+    "DOC-22"
+  ],
+  "document_records": [
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-01",
+      "file_name": "880142bc-en.pdf",
+      "relative_path": "880142bc-en.pdf",
+      "checksum_sha256": "23fd9e49e4e7e3a7f7c93dd8288d1c00c2e90c0517603ec17e9664954e00ed70",
+      "title": "Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education",
+      "institutional_authors": [
+        "OECD (Higher Education Policy Team)"
+      ],
+      "authors_citation": "OECD",
+      "publication_date": "2026-12-14",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "OECD. (2026, December 14). Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education [Policy brief]. OECD Publishing.",
+      "source_type": "Policy Brief",
+      "authority_level": "international_org",
+      "macro_axis": "Educación y Talento",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Analiza cómo la IA generativa y agéntica desafía la validez, confiabilidad y credibilidad de la evaluación en educación superior; sintetiza encuestas de uso no permitido de IA (Francia 47%, Australia 40%, Reino Unido 32%) y propone rediseño programático de evaluaciones con 4 consideraciones de política institucional y sistémica.",
+        "geography": "Países OCDE / Global (ejemplos Francia, Australia, Reino Unido, Noruega, Suecia)",
+        "time": "2024-2026 (prospectiva de reforma evaluativa)",
+        "ai_capability_focus": "Evaluación auténtica y dialógica, detección de IA, agentes IA en cursos en línea, alfabetización en IA",
+        "has_empirical_data": "Sí (síntesis de encuestas de integridad académica)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 494099,
+        "page_count": 14,
+        "total_words": 7371,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 14,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-02",
+      "file_name": "Anthropic Economic Index report- Cadences.pdf",
+      "relative_path": "Anthropic Economic Index report- Cadences.pdf",
+      "checksum_sha256": "5215ed71fc9f95c67a0fabdf57f35e15462943405c9a7b7278cc8c32d8455828",
+      "title": "Anthropic Economic Index report: Cadences",
+      "institutional_authors": [
+        "Anthropic"
+      ],
+      "authors_citation": "Massenkoff, M., Lyubich, E., Sacher, S., Hitzig, Z., Zhang, S., Heller, R., & McCrory, P.",
+      "publication_date": "2026-06-26",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Massenkoff, M., Lyubich, E., Sacher, S., Hitzig, Z., Zhang, S., Heller, R., & McCrory, P. (2026, June 26). Anthropic Economic Index report: Cadences. Anthropic.",
+      "source_type": "Informe empírico / Telemetría y encuesta",
+      "authority_level": "industry_research",
+      "macro_axis": "Economía, Productividad y Trabajo",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Estudia ritmos diarios y semanales de uso de Claude (chat, Cowork, Claude Code y 1P API), autonomía por tipo de artefacto y primeros resultados de la Anthropic Economic Index Survey vinculada a telemetría (n≈9,700), contrastando exposición observada, teórica, reportada y anticipada a 12 meses.",
+        "geography": "Global (con desagregación EE. UU., países de altos y bajos ingresos)",
+        "time": "Abril-Junio 2026 (con proyección de exposición a 12 meses)",
+        "ai_capability_focus": "Uso agéntico (Claude Code, Cowork, 1P API), autonomía de IA (escala 1-5), artefactos de salida, cadencias laborales",
+        "has_empirical_data": "Sí (telemetría continua horaria + Economic Index Survey n≈9,700 vinculados; entrevistas previas n=81,000)",
+        "has_scenarios": "Parcial (expectativas a 12 meses de automatización de tareas)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 3259219,
+        "page_count": 33,
+        "total_words": 7960,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 33,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-03",
+      "file_name": "Anthropic Economic Index report- Undercurrents.pdf",
+      "relative_path": "Anthropic Economic Index report- Undercurrents.pdf",
+      "checksum_sha256": "928445c1a6739301126e3eaae3e168718923ec0d7cdf5f80c5f377ea53a640e2",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "institutional_authors": [
+        "Anthropic"
+      ],
+      "authors_citation": "Legate-Yang, R., Lyubich, E., Heller, R., Massenkoff, M., & McCrory, P.",
+      "publication_date": "2026-12-15",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Legate-Yang, R., Lyubich, E., Heller, R., Massenkoff, M., & McCrory, P. (2026, December 15). Anthropic Economic Index report: Undercurrents. Anthropic.",
+      "source_type": "Informe econométrico y laboral",
+      "authority_level": "industry_research",
+      "macro_axis": "Economía, Productividad y Trabajo",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Evalúa evidencia macro y microeconómica del impacto de la IA en EE. UU.: aceleración de +6 pp en crecimiento anual de productividad laboral en el cuartil de industrias más expuestas desde 2025 (~1.5 pp al crecimiento total), sin efectos visibles aún en desempleo o salarios relativos, caída cercana a 20% en matrícula de computación desde 2024 y ascenso del trabajo agéntico.",
+        "geography": "Estados Unidos (63 industrias BEA, CPS, CES, OEWS y usuarios de Claude)",
+        "time": "2012-Q2/Q3 2026 (con foco en punto de inflexión 2025-2026)",
+        "ai_capability_focus": "Productividad sectorial por exposición a IA, tareas de cómputo/oficina/escritura, trabajo agéntico en 1P API, modelos de razonamiento",
+        "has_empirical_data": "Sí (productividad BEA/BLS 63 industrias; panel encuesta n≈650; muestra vinculada n≈17,650; NY Fed SCE; matrícula universitaria NSC)",
+        "has_scenarios": "Parcial (expectativas salariales y de empleo a 12 meses / 2027)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 2727380,
+        "page_count": 17,
+        "total_words": 11582,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 17,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-04",
+      "file_name": "Anthropic’s Advanced AI Framework .pdf",
+      "relative_path": "Anthropic’s Advanced AI Framework .pdf",
+      "checksum_sha256": "188237ed8efe9c08f5411d941965b0ec14a722c67a1f1d964395da218ca2c751",
+      "title": "Anthropic's Advanced AI Framework",
+      "institutional_authors": [
+        "Anthropic"
+      ],
+      "authors_citation": "Anthropic",
+      "publication_date": "2026-06",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Anthropic. (2026, June). Anthropic's Advanced AI Framework. Anthropic.",
+      "source_type": "Marco regulatorio y de seguridad de frontera",
+      "authority_level": "industry_policy",
+      "macro_axis": "Gobernanza, Ética y Seguridad de Frontera",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Propone un marco federal en dos partes para IA de frontera: (1) obligaciones para desarrolladores cubiertos en pruebas, evaluadores externos, transparencia (safety frameworks, system cards, reportes semestrales) y reporte de incidentes críticos ante cuatro categorías de riesgo catastrófico; y (2) inversiones intersectoriales en resiliencia biológica y cibernética.",
+        "geography": "Estados Unidos (gobierno federal y estatal; principios adaptables internacionalmente)",
+        "time": "Corto y mediano plazo (2026+, revisión anual de umbrales)",
+        "ai_capability_focus": "Evaluación de capacidades peligrosas (armas biológicas, ciberoperaciones ofensivas, pérdida de control, I+D automatizada), transparencia, system cards, reportes de incidentes",
+        "has_empirical_data": "No (propuesta normativa con umbrales técnicos cuantitativos, ej. >10^25 FLOPs)",
+        "has_scenarios": "Parcial (modelos de amenaza de riesgos catastróficos)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 429447,
+        "page_count": 19,
+        "total_words": 5357,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 19,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-05",
+      "file_name": "Appendix to “Anthropic Economic Index report- Undercurrents”.pdf",
+      "relative_path": "Appendix to “Anthropic Economic Index report- Undercurrents”.pdf",
+      "checksum_sha256": "ec1b72b56126c7f4ba86e9a37874f70f5da36464593a09b76ef24fba9d4fb973",
+      "title": "Appendix to 'Anthropic Economic Index report: Undercurrents'",
+      "institutional_authors": [
+        "Anthropic"
+      ],
+      "authors_citation": "Legate-Yang, R., Lyubich, E., Heller, R., Massenkoff, M., & McCrory, P.",
+      "publication_date": "2026-12",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Legate-Yang, R., Lyubich, E., Heller, R., Massenkoff, M., & McCrory, P. (2026, December). Appendix to 'Anthropic Economic Index report: Undercurrents'. Anthropic.",
+      "source_type": "Apéndice metodológico y econométrico",
+      "authority_level": "industry_research",
+      "macro_axis": "Economía, Productividad y Trabajo",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Documenta las especificaciones econométricas del informe Undercurrents: estimadores DID, imputación lineal y LDV sobre 63 industrias BEA, pruebas de robustez con variables de control, ajuste de TFP por utilización, crecimiento del empleo en nómina (CES) y participación del trabajo en el valor agregado (labor share 2005-2026).",
+        "geography": "Estados Unidos (63 industrias BEA, datos CES, CPS, OEWS, QCEW)",
+        "time": "2005-Q3 2026 (ventanas de estimación 2012-2019, 2020-2024, 2025-Q2 2026)",
+        "ai_capability_focus": "Medición econométrica de exposición observada a IA y validación de robustez de productividad y demanda laboral",
+        "has_empirical_data": "Sí (tablas de robustez DID, imputación lineal, LDV, TFP ajustada por utilización, labor share)",
+        "has_scenarios": "No (análisis contrafactual histórico/econométrico)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1148546,
+        "page_count": 19,
+        "total_words": 6823,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.942,
+        "non_empty_pages": 19,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-06",
+      "file_name": "CLAUDE Wellbeing and AI use  a study of 2000 Claude users.pdf",
+      "relative_path": "CLAUDE Wellbeing and AI use  a study of 2000 Claude users.pdf",
+      "checksum_sha256": "e25c51f3497f955e354d9d4f2773b4b2cfedb6b7dac92c6007e0443d177cb412",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "institutional_authors": [
+        "Anthropic"
+      ],
+      "authors_citation": "Anthropic",
+      "publication_date": "2026-12-02",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Anthropic. (2026, December 2). Wellbeing and AI use: A study of 2,000 Claude users. Anthropic.",
+      "source_type": "Estudio observacional longitudinal y cualitativo",
+      "authority_level": "industry_research",
+      "macro_axis": "Bienestar, Percepción Ciudadana y Sociedad",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Estudio observacional longitudinal (n=2,192 en marzo; n=624 en seguimiento a 6 meses) sobre bienestar (satisfacción vital, capacidades, autoconocimiento y relaciones) y uso de IA: cómo se usa la IA (intencionalidad, aumentación vs resignación) se asocia más con el bienestar que la cantidad de tiempo; el puntaje de capacidades cayó −0.09 (−0.27 en jóvenes de 18-24 años), sin evidencia causal atribuible al volumen de uso.",
+        "geography": "Global (muestra aleatoria del 3% de usuarios Free/Pro/Max de Claude.ai, mayores de 18 años)",
+        "time": "Marzo 2026 (línea base n=2,192) y Septiembre 2026 (seguimiento longitudinal n=624)",
+        "ai_capability_focus": "Interacción humano-IA, intencionalidad de uso, percepción de aumentación vs resignación, erosión/mejora de habilidades, sicofancia",
+        "has_empirical_data": "Sí (encuesta estructurada + entrevistas Anthropic Interviewer + telemetría de uso; tablas de correlaciones y regresiones)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 3196566,
+        "page_count": 47,
+        "total_words": 15109,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 47,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-07",
+      "file_name": "De-la-digitalizacion-a-la-inteligencia-artificial-como-transformar-las-promesas-en-productividad.pdf",
+      "relative_path": "De-la-digitalizacion-a-la-inteligencia-artificial-como-transformar-las-promesas-en-productividad.pdf",
+      "checksum_sha256": "aa808a6da0aa70139abac06e74540261fd4e97edaca42846b1c49b656f02ba49",
+      "title": "De la digitalización a la inteligencia artificial: cómo transformar las promesas en productividad",
+      "institutional_authors": [
+        "Banco Interamericano de Desarrollo (BID)"
+      ],
+      "authors_citation": "Cristia, J., Keefer, P., Rocha, N., & Volpe Martincus, C. (Eds.)",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "es",
+      "apa7_reference": "Cristia, J., Keefer, P., Rocha, N., & Volpe Martincus, C. (Eds.). (2026). De la digitalización a la inteligencia artificial: Cómo transformar las promesas en productividad (Serie Desarrollo en las Américas, IDB-BK-315). Banco Interamericano de Desarrollo.",
+      "source_type": "Informe insignia / Libro de investigación (Serie DIA)",
+      "authority_level": "international_org",
+      "macro_axis": "Economía, Productividad y Trabajo",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Libro insignia del BID (422 pp.) que analiza la paradoja entre promesa tecnológica y baja productividad en ALC: compila 188 evaluaciones causales (68% con efectos positivos en digitalización, solo 2% aún en IA), modela ganancias acumuladas de PIB a 10 años en 3 escenarios (0.3% bajo vs 5.1% alto en ALC; 5.6% en Costa Rica) y formula una agenda integral de políticas en educación, salud, protección social, seguridad, tributación, trámites, empresas y comercio.",
+        "geography": "América Latina y el Caribe (13+ países, incluye Costa Rica, Brasil, México, Colombia, Argentina, Chile, etc.)",
+        "time": "Diagnóstico 2018-2025 + simulaciones macroeconómicas a horizonte de 10 años (2026-2036)",
+        "ai_capability_focus": "Predicción, generación de contenido y acción orientada a objetivos; interoperabilidad de datos; plataformas educativas, salud digital, seguridad, tributación y productividad empresarial",
+        "has_empirical_data": "Sí (188 evaluaciones causales; gasto IA ALC; simulaciones PTF/PIB en 3 escenarios para 13 países; datos sectoriales educación, salud, tributación, trámites y empresas)",
+        "has_scenarios": "Sí (3 escenarios cuantitativos a 10 años: BA-BI, MA-MI y AA-AI)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 11256449,
+        "page_count": 422,
+        "total_words": 168836,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.918,
+        "non_empty_pages": 408,
+        "low_quality_page_count": 14,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-08",
+      "file_name": "Enterprise AI Strategy, Governance and Transformation.pdf",
+      "relative_path": "Enterprise AI Strategy, Governance and Transformation.pdf",
+      "checksum_sha256": "317758ffe367a2dbcebafdf8f25b831c6a289f90f4c83b55207e14049114bd02",
+      "title": "Enterprise AI Strategy, Governance and Transformation: An Executive Blueprint",
+      "institutional_authors": [
+        "ait3ch360.com (Publicación independiente ejecutiva)"
+      ],
+      "authors_citation": "Kumar M, K.",
+      "publication_date": "2026-11",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Kumar M, K. (2026, November). Enterprise AI strategy, governance and transformation: An executive blueprint. ait3ch360.com.",
+      "source_type": "Blueprint ejecutivo / Marco de gestión empresarial",
+      "authority_level": "private_practitioner",
+      "macro_axis": "Estrategia Empresarial y Adopción Productiva",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Guía estructurada en 6 pilares y 7 partes para juntas directivas y alta dirección: estrategia de valor en 4 canales (ingresos, costos/productividad, riesgo/resiliencia y calidad de decisión), arquitectura de gobernanza (AI Council, 3 líneas de defensa, taxonomía de riesgos), fundamentos de datos, MLOps/LLMOps, guardrails para IA agéntica, modelo operativo y medición.",
+        "geography": "Global / Corporativo (orientado a juntas directivas, CEOs y CXOs)",
+        "time": "Horizontes de despliegue: 100 días, 12-24 meses y 3 horizontes estratégicos",
+        "ai_capability_focus": "Capas de capacidad de IA empresarial, portafolio de casos de uso, MLOps/LLMOps, patrones y guardrails de IA generativa y agéntica, AI FinOps, tres líneas de defensa",
+        "has_empirical_data": "No (rangos e indicadores ilustrativos de planificación ejecutiva; no reporta encuesta primaria)",
+        "has_scenarios": "Parcial (hoja de ruta de 3 horizontes y análisis de escenarios decisionales)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 100572,
+        "page_count": 50,
+        "total_words": 9082,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 50,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-09",
+      "file_name": "Estándares Iberoamericanos sobre el uso de Datos Personales en Sistemas de Inteligencia Artificial.pdf",
+      "relative_path": "Estándares Iberoamericanos sobre el uso de Datos Personales en Sistemas de Inteligencia Artificial.pdf",
+      "checksum_sha256": "7e89f7dd0ce05a8ac6f31fc76a292780218c514efdd86f7f7d2674d229fb97dc",
+      "title": "Estándares Iberoamericanos sobre el uso de Datos Personales en Sistemas de Inteligencia Artificial",
+      "institutional_authors": [
+        "Red Iberoamericana de Protección de Datos (RIPD)"
+      ],
+      "authors_citation": "Red Iberoamericana de Protección de Datos (RIPD)",
+      "publication_date": "2026-11",
+      "publication_year": 2026,
+      "language": "es",
+      "apa7_reference": "Red Iberoamericana de Protección de Datos. (2026, noviembre). Estándares iberoamericanos sobre el uso de datos personales en sistemas de inteligencia artificial. RIPD.",
+      "source_type": "Estándar normativo regional (soft law orientador)",
+      "authority_level": "regional_regulatory_network",
+      "macro_axis": "Gobernanza, Ética y Seguridad de Frontera",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Establece criterios orientadores armonizados para Iberoamérica sobre protección de datos personales en tratamientos que incorporan IA, centrándose en el ciclo de vida del tratamiento (no en el sistema abstracto), lealtad, transparencia y explicabilidad sustantiva, garantías reforzadas para grupos vulnerables, cadena de valor de proveedores y límites al scraping/reutilización masiva de datos públicos.",
+        "geography": "Iberoamérica (autoridades de protección de datos de América Latina, España y Portugal)",
+        "time": "Vigente desde noviembre 2026 (enfoque tecnológicamente neutral de largo plazo)",
+        "ai_capability_focus": "Tratamiento de datos personales a lo largo del ciclo de vida de IA (entrenamiento, validación, inferencias, perfilado, decisiones automatizadas), transparencia, explicabilidad y protección de grupos vulnerables",
+        "has_empirical_data": "No (instrumento normativo/estándar técnico-jurídico)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1224330,
+        "page_count": 27,
+        "total_words": 11730,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.904,
+        "non_empty_pages": 26,
+        "low_quality_page_count": 1,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-10",
+      "file_name": "file_626F5AEF-1201-448C-88FE-FCCFB040EBE7.pdf",
+      "relative_path": "file_626F5AEF-1201-448C-88FE-FCCFB040EBE7.pdf",
+      "checksum_sha256": "80b2f4fb6169d0b166787cb71ba077395e7cc550701f8d905b1403c388e2b1ca",
+      "title": "Adopción de la inteligencia artificial en empresas de América Latina: Análisis comparativo regional e internacional",
+      "institutional_authors": [
+        "Comisión Económica para América Latina y el Caribe (CEPAL) / BMZ-GIZ / Alianza Digital UE-ALC"
+      ],
+      "authors_citation": "Jung, J., Katz, R., & Valencia, R.",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "es",
+      "apa7_reference": "Jung, J., Katz, R., & Valencia, R. (2026). Adopción de la inteligencia artificial en empresas de América Latina: Análisis comparativo regional e internacional (Documentos de Proyectos). Comisión Económica para América Latina y el Caribe (CEPAL).",
+      "source_type": "Documento de Proyectos / Estudio econométrico comparativo",
+      "authority_level": "international_org",
+      "macro_axis": "Estrategia Empresarial y Adopción Productiva",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Audita las encuestas oficiales de 17 países latinoamericanos (solo Brasil, Colombia y México preguntan sobre IA), estima mediante PCA y econometría la adopción empresarial de IA en 2025 por país, tamaño y 11 sectores (Uruguay 16.5%, Chile 13.5%, Brasil 13.0%, Costa Rica 10.3%, Nicaragua 5.3%), cuantifica la brecha frente a la OCDE (162.3% en pequeñas, 136.2% en medianas, 91.8% en grandes) y propone políticas de observatorio y aceleración PyME.",
+        "geography": "América Latina (17 países, incluye Costa Rica) en contraste con países de la OCDE",
+        "time": "Encuestas oficiales 2020-2024 + estimaciones econométricas para 2025 (publicado 2026)",
+        "ai_capability_focus": "Adopción empresarial de IA por tamaño (pequeñas, medianas, grandes) y sector (TIC, financiero, profesional, industria, comercio, etc.), medición oficial y aceleración PyME",
+        "has_empirical_data": "Sí (relevamiento encuestas oficiales 17 países; modelos PCA y regresión n=156/468/1,475; Cuadro A1.1 completo por país, tamaño y 11 sectores; brechas OCDE-AL)",
+        "has_scenarios": "No (estimaciones predictivas transversales 2025 y recomendaciones de hoja de ruta)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 2844748,
+        "page_count": 75,
+        "total_words": 31596,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.942,
+        "non_empty_pages": 75,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-11",
+      "file_name": "FUTURES OF AI Scenarios Report.pdf",
+      "relative_path": "FUTURES OF AI Scenarios Report.pdf",
+      "checksum_sha256": "466a48ee38a89a36b60143f77c3709e1a0e0215b0154524fe5296347ce5892f6",
+      "title": "FUTURES OF AI: Scenarios Report",
+      "institutional_authors": [
+        "FuturesofAI.org / Multiverse Design (apoyo Robert Wood Johnson Foundation - CAF America)"
+      ],
+      "authors_citation": "Zaidi, L., & Damiani, J. (con Ashby, M., Karppinen, J., & Hoo, T.)",
+      "publication_date": "2026-12-02",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Zaidi, L., & Damiani, J. (2026, December 2). Futures of AI: Scenarios report. FuturesofAI.org / Multiverse Design.",
+      "source_type": "Informe de escenarios prospectivos",
+      "authority_level": "nonprofit_think_tank",
+      "macro_axis": "Escenarios y Prospectiva de IA",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Explora cinco futuros alternativos de la IA centrados en el eje del poder (centralizado, descentralizado o irrelevante): (1) The Enshittified Economy (Prob. Alta, Centralizado), (2) Artificial Entropy (Prob. Alta, Descentralizado), (3) The Tech Oligarchy (Prob. Media, Centralizado), (4) The Industrial Evolution / ARI (Prob. Baja, Descentralizado) y (5) Magnifica Machina / ASI (Prob. Baja, Poder irrelevante).",
+        "geography": "Estados Unidos (contexto estadounidense con implicaciones geopolíticas globales)",
+        "time": "Horizonte abierto de corto a largo plazo (2026+; desde inmediato hasta futuro lejano ASI)",
+        "ai_capability_focus": "Colapso de modelos, proliferación de agentes abiertos/locales, vigilancia y manipulación informacional, IA de nicho/científica/regenerativa (ARI) y superinteligencia artificial (ASI)",
+        "has_empirical_data": "Parcial (construido sobre base cuali-cuantitativa de 282 drivers y >1,000 señales/tendencias + validación con panel de 8 expertos)",
+        "has_scenarios": "Sí (5 escenarios completos con probabilidad, distribución de poder, microficciones y aceleradores)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 25753770,
+        "page_count": 41,
+        "total_words": 9041,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.823,
+        "non_empty_pages": 36,
+        "low_quality_page_count": 5,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-12",
+      "file_name": "Guía para la adopción ética de la inteligencia artificial en la  Administraciones públicas.pdf",
+      "relative_path": "Guía para la adopción ética de la inteligencia artificial en la  Administraciones públicas.pdf",
+      "checksum_sha256": "cd2ef1267605eb82ab742be4d097021d18a6523b129a7776c6d142b9afe7c167",
+      "title": "Guía para la adopción ética de la inteligencia artificial en las Administraciones públicas",
+      "institutional_authors": [
+        "Administración General del Estado de España (Ministerio para la Transformación Digital y de la Función Pública / AESIA)"
+      ],
+      "authors_citation": "Gobierno de España (AAPP / Dirección General de IA - AESIA)",
+      "publication_date": "2026-11",
+      "publication_year": 2026,
+      "language": "es",
+      "apa7_reference": "Ministerio para la Transformación Digital y de la Función Pública. (2026, noviembre). Guía para la adopción ética de la inteligencia artificial en las Administraciones públicas. Gobierno de España.",
+      "source_type": "Guía operativa de gobernanza y cumplimiento normativo",
+      "authority_level": "national_government",
+      "macro_axis": "Gobernanza, Ética y Seguridad de Frontera",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Traduce el Reglamento Europeo de IA (UE 2024/1689) y el esquema institucional español (DGIA, AESIA, AEPD) en una guía práctica para administraciones públicas bajo cuatro principios irrenunciables (la IA no sustituye la decisión humana, no reduce garantías, debe aportar valor público real y mantiene vías de reclamación), cubriendo clasificación de riesgos, plazos y contratación pública.",
+        "geography": "España y marco de la Unión Europea (Reglamento UE 2024/1689 - AI Act)",
+        "time": "Noviembre 2026 y plazos de aplicación progresiva del Reglamento Europeo de IA",
+        "ai_capability_focus": "Clasificación por niveles de riesgo (inaceptable, alto riesgo, transparencia, mínimo), supervisión humana, contratación pública de IA, ciclo de vida ético en servicios públicos",
+        "has_empirical_data": "No (guía normativa y operativa; incluye ejemplos de casos de uso y clasificación de riesgos)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1203205,
+        "page_count": 50,
+        "total_words": 15309,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.925,
+        "non_empty_pages": 49,
+        "low_quality_page_count": 1,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-13",
+      "file_name": "inference-energy-and-water-use.pdf",
+      "relative_path": "inference-energy-and-water-use.pdf",
+      "checksum_sha256": "70a02b319c8f1c315ac7396ce07d8a82e52cdce7b623775ed2b85840cb7e3cdb",
+      "title": "Inference Water and Energy Use",
+      "institutional_authors": [
+        "OpenAI"
+      ],
+      "authors_citation": "Chun, S., Donnelly, R., Mohammad, A., & Gaubert, R.",
+      "publication_date": "2026-12-09",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Chun, S., Donnelly, R., Mohammad, A., & Gaubert, R. (2026, December 9). Inference water and energy use. OpenAI.",
+      "source_type": "Estudio técnico empírico ambiental",
+      "authority_level": "industry_research",
+      "macro_axis": "Infraestructura, Energía y Sostenibilidad",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Primera evaluación industrial que reporta consumo directo e indirecto de agua, energía y emisiones por consulta en ChatGPT y Codex (julio 2026): mediana de 0.33 Wh (media 2.9 Wh, P90 2.7 Wh), agua directa in situ 0.002 mL (media 0.97 mL), agua indirecta de generación eléctrica 0.91 mL (0.55 mL sin hidroeléctrica; media 11 mL) y 0.15 g CO2e; preentrenamiento amortizado de 2.43 Wh (−34% mensual).",
+        "geography": "Infraestructura global y red eléctrica de EE. UU. (Google Cloud, Azure, CoreWeave; >27% de la flota de inferencia)",
+        "time": "Julio 2026 (inferencia) y corte octubre 2026 (amortización de preentrenamiento)",
+        "ai_capability_focus": "Huella energética, hídrica directa/indirecta y de CO2e por consulta multimodal (texto, imagen, audio, Codex) y amortización de preentrenamiento",
+        "has_empirical_data": "Sí (muestra del 0.1% de consultas ChatGPT y Codex; telemetría horaria GPU + PUE/WUE + red eléctrica; medianas, medias y P90)",
+        "has_scenarios": "No (estimación empírica puntual con análisis de sensibilidad hidroeléctrica y mejoras de eficiencia)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 377041,
+        "page_count": 18,
+        "total_words": 8437,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 18,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-14",
+      "file_name": "Inteligencia artificial y prospectiva en la  gestión pública de  América Latina  y el Caribe.pdf",
+      "relative_path": "Inteligencia artificial y prospectiva en la  gestión pública de  América Latina  y el Caribe.pdf",
+      "checksum_sha256": "f234947ed24e3fe24163561f816680190782f0c320f84cd308866b3234882796",
+      "title": "Inteligencia artificial y prospectiva en la gestión pública de América Latina y el Caribe",
+      "institutional_authors": [
+        "Comisión Económica para América Latina y el Caribe (CEPAL) — ILPES"
+      ],
+      "authors_citation": "Medina Vásquez, J., Sandoval Escudero, C., & Ocampo Arango, C.",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "es",
+      "apa7_reference": "Medina Vásquez, J., Sandoval Escudero, C., & Ocampo Arango, C. (2026). Inteligencia artificial y prospectiva en la gestión pública de América Latina y el Caribe (Serie Gestión Pública, N.º 93, LC/TS.2026/105). Comisión Económica para América Latina y el Caribe (CEPAL).",
+      "source_type": "Informe regional empírico / Serie Gestión Pública N.º 93",
+      "authority_level": "international_org",
+      "macro_axis": "Escenarios y Prospectiva de IA",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Diagnostica la incorporación de IA en la prospectiva pública de ALC sobre n=2,100 respuestas (muestreo intencional): 41.8% usa IA en prospectiva (vs ~66% OCDE-FEM), 54% tiene demanda latente y solo 3% la rechaza; 54.5% de instituciones carece de protocolo y solo 9% documenta prompts. Demuestra la 'tesis del amplificador': la experiencia prospectiva (1.66x por nivel) y la dedicación preferente (2.82x) elevan la probabilidad de uso de 13.1% a 84.4%.",
+        "geography": "América Latina y el Caribe (contraste temático con estudio global OCDE-FEM)",
+        "time": "Serie cualitativa 2022-2025-2026; Consulta Regional levantada del 1 al 17 de junio de 2026",
+        "ai_capability_focus": "IA en el ciclo prospectivo (diagnóstico, síntesis, construcción y simulación de escenarios), trazabilidad de prompts, IA en la sombra, madurez metodológica y soberanía analítica",
+        "has_empirical_data": "Sí (Consulta Regional n=2,100 respuestas; cortes n=1,203 / 1,311 / 1,739; regresión logística; 35+ cuadros; comparación con OCDE-FEM n=167)",
+        "has_scenarios": "Sí (uso de IA en el ciclo prospectivo y construcción de escenarios públicos; ruta estratégica regional)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1947556,
+        "page_count": 97,
+        "total_words": 39687,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.88,
+        "non_empty_pages": 90,
+        "low_quality_page_count": 7,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-15",
+      "file_name": "Marco de Aseguramiento de la Calidad de las Estadísticas y los Datos.pdf",
+      "relative_path": "Marco de Aseguramiento de la Calidad de las Estadísticas y los Datos.pdf",
+      "checksum_sha256": "1312fc3410be3ae5e1a49f8d3117968be759926ecedeba8635aa692cb80d8a8b",
+      "title": "OECD Statistics and Data Quality Assurance Framework",
+      "institutional_authors": [
+        "OECD"
+      ],
+      "authors_citation": "OECD",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "OECD. (2026). OECD statistics and data quality assurance framework. OECD Publishing.",
+      "source_type": "Marco técnico de aseguramiento de calidad estadística y de datos",
+      "authority_level": "international_org",
+      "macro_axis": "Datos, Medición y Calidad Estadística",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Actualiza el marco de calidad de estadísticas y datos de la OCDE incorporando la Sección 3.4 sobre adaptación del aseguramiento de calidad a la IA y la 'AI-Augmented Statistical Data Value Chain'. Define 7 objetivos comunes de calidad (accesibilidad, exactitud/confiabilidad, claridad, coherencia, completitud, solidez metodológica y oportunidad) y objetivos específicos para encuestas, microdatos, indicadores de política, datos ciudadanos y compuestos.",
+        "geography": "OCDE / Estándar internacional aplicable a sistemas estadísticos nacionales y organismos",
+        "time": "Vigente desde 2026 (actualización adaptada a IA y nuevas fuentes secundarias)",
+        "ai_capability_focus": "Cadena de valor estadística aumentada por IA (Figura 3.1), gobernanza de metadatos, calidad en encuestas, datos ciudadanos, telefonía móvil, redes sociales e indicadores compuestos",
+        "has_empirical_data": "No (marco normativo-metodológico con tablas de madurez, revisiones y tablero de calidad)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1313566,
+        "page_count": 53,
+        "total_words": 21116,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.929,
+        "non_empty_pages": 52,
+        "low_quality_page_count": 1,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-16",
+      "file_name": "Seis pilares para la transformación digital de la educación.pdf",
+      "relative_path": "Seis pilares para la transformación digital de la educación.pdf",
+      "checksum_sha256": "274b79241f8f530b1582a0947b9a17c0021b0f85dfaec7b128858eb43ff1111b",
+      "title": "Seis pilares para la transformación digital de la educación: Un marco común",
+      "institutional_authors": [
+        "UNESCO (con UNICEF, Microsoft, UIT, GPE, Ericsson, Google y ProFuturo — DTC)"
+      ],
+      "authors_citation": "UNESCO (Normén-Smith, J., & van Cappelle, F., Eds.)",
+      "publication_date": "2025",
+      "publication_year": 2025,
+      "language": "es",
+      "apa7_reference": "UNESCO. (2025). Seis pilares para la transformación digital de la educación: Un marco común. Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura.",
+      "source_type": "Marco estratégico y modelo de madurez sectorial",
+      "authority_level": "international_org",
+      "macro_axis": "Educación y Talento",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Propone una arquitectura común de dos capas para sistemas educativos: una capa exterior centrada en prioridades, finalidad y principios éticos/humanos/sostenibles, y una capa interior de seis pilares (coordinación y liderazgo; conectividad e infraestructura; costo y sostenibilidad; capacidad y cultura; contenidos y soluciones; datos y evidencia) para cerrar brechas digitales con equidad.",
+        "geography": "Global (alineado al Pacto Digital Global 2024 y ODS 4; dirigido a ministerios de Educación y TIC)",
+        "time": "Edición original 2024 / edición español 2025 (horizonte Agenda 2030)",
+        "ai_capability_focus": "Ecosistema habilitante de transformación digital educativa: coordinación, conectividad, costo/sostenibilidad, capacidad/cultura, contenidos/soluciones y datos/evidencia",
+        "has_empirical_data": "No (marco conceptual-operativo y catálogo de recursos políticos)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1637050,
+        "page_count": 28,
+        "total_words": 11332,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.934,
+        "non_empty_pages": 28,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-17",
+      "file_name": "The OECD.AI Index Technical paper.pdf",
+      "relative_path": "The OECD.AI Index Technical paper.pdf",
+      "checksum_sha256": "bb6af742ed0dfe2fe33619be470efba24567ff006cab75283edcca6e33c6cb65",
+      "title": "The OECD.AI Index: Technical paper",
+      "institutional_authors": [
+        "OECD (Working Party on AI Governance — AIGO / AIEDT)"
+      ],
+      "authors_citation": "Russo, L., Mollins, J., & Marchi, S. (OECD)",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "OECD. (2026). The OECD.AI Index: Technical paper (DSTI/DPC/AIGO(2025)1/FINAL). OECD Publishing.",
+      "source_type": "Documento técnico de índice compuesto",
+      "authority_level": "international_org",
+      "macro_axis": "Datos, Medición y Calidad Estadística",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Presenta la metodología y resultados 2023-2024 del OECD.AI Index, un indicador compuesto que monitorea la implementación de la Recomendación de IA de la OCDE mediante 28 indicadores en 5 componentes (AI R&D, Enabling Infrastructure, Policy Environment, Jobs and Skills, International Co-operation), combinando estadísticas oficiales, encuestas, fuentes no tradicionales (VC, GitHub, Epoch AI) e indicadores cualitativos, con umbral de imputación de 15% y pruebas de robustez.",
+        "geography": "Países miembros de la OCDE (incluye Costa Rica como miembro OCDE; expansión prevista a adherentes y GPAI)",
+        "time": "Resultados de línea base 2023 y 2024 (publicado 2026; actualización anual y revisión bienal)",
+        "ai_capability_focus": "Medición nacional de ecosistemas de IA confiable: I+D en IA, infraestructura habilitante (cómputo/datos/conectividad), entorno de políticas/gobernanza, empleos y habilidades, y cooperación internacional",
+        "has_empirical_data": "Sí (índice compuesto de 28 indicadores en 5 componentes para países OCDE en 2023 y 2024; pruebas PCA, correlaciones y sensibilidad)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 2660361,
+        "page_count": 56,
+        "total_words": 18633,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.945,
+        "non_empty_pages": 56,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-18",
+      "file_name": "Una mirada sobre la educación superior en América Latina y el Caribe.pdf",
+      "relative_path": "Una mirada sobre la educación superior en América Latina y el Caribe.pdf",
+      "checksum_sha256": "c4fb2fbf5407a3f73bfba5fdc10477d92f9906c47f7fd26149b442a7e2c5606d",
+      "title": "Una mirada sobre la educación superior en América Latina y el Caribe",
+      "institutional_authors": [
+        "UNESCO IESALC (Observatorio de Políticas de Educación Superior — HEPO)"
+      ],
+      "authors_citation": "Gutović, V., Beltrán, D. S., & Bouckaert, M. (UNESCO IESALC)",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "es",
+      "apa7_reference": "Gutović, V., Beltrán, D. S., & Bouckaert, M. (2026). Una mirada sobre la educación superior en América Latina y el Caribe. UNESCO IESALC.",
+      "source_type": "Informe regional de tendencias y políticas educativas",
+      "authority_level": "international_org",
+      "macro_axis": "Educación y Talento",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Analiza sistemas y políticas de educación superior en ALC a partir de HEPO y el IEU: casi 31 millones de estudiantes (TBM 59% vs 44% mundial), 84% concentrado en licenciatura (CINE 6), 18% graduados STEM, brecha de empleabilidad en planes nacionales (55% ALC vs 70% global), gasto público mediano de 0.81% del PIB (Costa Rica 1.27%) y alertas sobre gobernanza y evaluación ante la IA (40% de instituciones preocupadas por equidad/constancia).",
+        "geography": "América Latina y el Caribe (incluye datos nacionales de 19+ países, entre ellos Costa Rica)",
+        "time": "Series históricas 2004-2024 y políticas vigentes a 2026",
+        "ai_capability_focus": "Gobernanza de IA en educación superior, validez de evaluaciones asistidas por IA, alfabetización docente en IA, empleabilidad y competencias STEM",
+        "has_empirical_data": "Sí (datos IEU y HEPO: matrícula 31M, TBM 59%, STEM 18%, gasto público/PIB por país incl. Costa Rica 1.27%, encuesta IESALC sobre IA en evaluación 40%)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 881102,
+        "page_count": 53,
+        "total_words": 26757,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.944,
+        "non_empty_pages": 53,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-19",
+      "file_name": "Unesco recomendaciones educacion.pdf",
+      "relative_path": "Unesco recomendaciones educacion.pdf",
+      "checksum_sha256": "8a0aca0cde6c40a28ce457af04e5d059dad64fb4d16ba5ca2d7848da5642e992",
+      "title": "Recommendation on Education for Peace, Human Rights and Sustainable Development: A guide for youth by youth",
+      "institutional_authors": [
+        "UNESCO (SDG 4 Youth & Student Network)"
+      ],
+      "authors_citation": "Banda, Y., Lee, E., & Mallory, K. (UNESCO)",
+      "publication_date": "2026",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "UNESCO. (2026). Recommendation on education for peace, human rights and sustainable development: A guide for youth by youth. UNESCO. https://doi.org/10.54675/JBLS7338",
+      "source_type": "Guía normativa y participativa para juventudes",
+      "authority_level": "international_org",
+      "macro_axis": "Bienestar, Percepción Ciudadana y Sociedad",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Traduce la Recomendación de la UNESCO de 2023 sobre Educación para la Paz, los Derechos Humanos y el Desarrollo Sostenible a una guía co-diseñada por jóvenes: articula 14 principios rectores, ciudadanía global (GCED), derechos humanos (HRE), desarrollo sostenible (ESD) y acciones frente a desinformación, polarización y ciberacoso en espacios digitales.",
+        "geography": "Global (consulta con >360 jóvenes de múltiples regiones; basada en la Recomendación UNESCO 2023)",
+        "time": "2023-2030 (Agenda Educación 2030 / ODS 4)",
+        "ai_capability_focus": "Alfabetización mediática y digital, desinformación, seguridad en línea, derechos humanos y sostenibilidad como contrapeso normativo a riesgos socio-digitales",
+        "has_empirical_data": "Parcial (estadística puntual de consulta: 3 de cada 4 países con consultas educativas juveniles; >360 jóvenes consultados)",
+        "has_scenarios": "No"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 5222065,
+        "page_count": 65,
+        "total_words": 26012,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.918,
+        "non_empty_pages": 64,
+        "low_quality_page_count": 3,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-20",
+      "file_name": "WDR2026 Promesa de la IA.pdf",
+      "relative_path": "WDR2026 Promesa de la IA.pdf",
+      "checksum_sha256": "19ca434800e6ff854ea25ad8781f54103403b7a323c0bd2354bc46cf5c97a5f6",
+      "title": "World Development Report 2026: The Promise of Artificial Intelligence (Overview)",
+      "institutional_authors": [
+        "World Bank Group"
+      ],
+      "authors_citation": "World Bank (Nayyar, G., Athey, S., & Akcigit, U., Leads)",
+      "publication_date": "2026-08",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "World Bank. (2026). World development report 2026: The promise of artificial intelligence (Overview). World Bank Group. https://doi.org/10.1596/978-1-4648-2331-2",
+      "source_type": "Informe insignia de desarrollo global (Overview oficial)",
+      "authority_level": "international_org",
+      "macro_axis": "Economía, Productividad y Trabajo",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Overview del WDR 2026 del Banco Mundial: plantea la tríada Adoptar–Adaptar–Avanzar y el valor estratégico de la 'Small AI' para economías en desarrollo. Muestra que menos de 1/10 empleos en países en desarrollo son susceptibles a automatización (vs >1/3 en economías de altos ingresos) mientras 1 de cada 6 sería potenciado; destaca la concentración de la cadena global de IA (EE. UU./China/Taiwán/Corea/Países Bajos) y el triple rol estatal (habilitador, usuario ancla y regulador flexible).",
+        "geography": "Global con énfasis en países de ingresos bajos y medios (137 países exposición laboral; encuesta empresarial en 7 países incl. México, India, Kenia, Nigeria, EE. UU.)",
+        "time": "Evidencia 2022-2026 + proyecciones de crecimiento potencial y hojas de ruta de mediano plazo",
+        "ai_capability_focus": "'Small AI' y modelos en idiomas locales, IA predictiva en back-office público, cadena de valor de cómputo concentrada, gobiernos como habilitadores, usuarios y reguladores",
+        "has_empirical_data": "Sí (World Bank Enterprise Survey on AI Adoption 7 países n=4,205 firmas; exposición laboral 137 países; estrategias nacionales >80 países; proyecciones de crecimiento potencial)",
+        "has_scenarios": "Sí (escenarios de impacto en crecimiento potencial: economías avanzadas 1.2%→3.6% vs en desarrollo 4.1%→4.9%; rutas Adopt-Adapt-Advance)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 2433832,
+        "page_count": 69,
+        "total_words": 31446,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.877,
+        "non_empty_pages": 64,
+        "low_quality_page_count": 5,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-21",
+      "file_name": "WEF_Future_of_Jobs_Report_2027.pdf",
+      "relative_path": "WEF_Future_of_Jobs_Report_2027.pdf",
+      "checksum_sha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+      "title": "Future of Jobs Report 2027",
+      "institutional_authors": [
+        "World Economic Forum (WEF)"
+      ],
+      "authors_citation": "World Economic Forum",
+      "publication_date": "2026-12",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "World Economic Forum. (2026, December). Future of jobs report 2027 [Insight report]. World Economic Forum.",
+      "source_type": "Informe global de encuesta a empleadores y prospectiva laboral",
+      "authority_level": "international_org",
+      "macro_axis": "Escenarios y Prospectiva de IA",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Encuesta a más de 1,500 grandes empleadores (55 economías, 28 industrias) con horizonte 2027-2032: proyecta 217M empleos creados vs 128M desplazados (+89M netos; 23% rotación estructural), disrupción del 40% de habilidades centrales (45% en ALC), IA generativa/agéntica como principal impulsor (60% global, 64% ALC; 93% esperan impacto neto positivo), contraste empleadores vs empleados (ADP) y perfiles detallados por país, región e industria.",
+        "geography": "Global (55 economías, 28 industrias, 17 clústeres; incluye perfil regional de América Latina y el Caribe)",
+        "time": "Horizonte prospectivo 2027-2032 (encuesta levantada en 2026; serie histórica desde 2016)",
+        "ai_capability_focus": "IA generativa y agéntica como motor #1 de transformación (60% global; 64% ALC), alfabetización en IA (82% al alza), despliegue aumentado (~40% roles) vs autónomo (38%), brecha de mitigación de erosión de habilidades (53% observan vs 29% mitigan)",
+        "has_empirical_data": "Sí (Future of Jobs Survey 2026: >1,500 empleadores globales, >24M trabajadores, cobertura modelada 1.48B empleos = 48% empleo mundial OIT; colaboración ADP y NVIDIA)",
+        "has_scenarios": "Sí (proyecciones combinadas de 5 macrotendencias al 2032: creación/desplazamiento de empleos, disrupción de habilidades y despliegue autónomo vs aumentado)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 11066468,
+        "page_count": 345,
+        "total_words": 177077,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.947,
+        "non_empty_pages": 345,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    },
+    {
+      "schema_version": "0.3.0",
+      "document_id": "DOC-22",
+      "file_name": "What half a million people want from AI.pdf",
+      "relative_path": "What half a million people want from AI.pdf",
+      "checksum_sha256": "067394528ec1a83cee80760ad0857be8a81d6a21275e1e517272886a6370f179",
+      "title": "What half a million people want from AI",
+      "institutional_authors": [
+        "The Anthropic Institute"
+      ],
+      "authors_citation": "Handa, K., Carter, S., Turman, K., Zhang, M., Hong, J., Larsson, C., et al.",
+      "publication_date": "2026-12-10",
+      "publication_year": 2026,
+      "language": "en",
+      "apa7_reference": "Handa, K., Carter, S., Turman, K., Zhang, M., Hong, J., Larsson, C., Julapalli, M., Chen, B., Swannack, J., Kuokka, D., Wilmers, N., Zou, C., Massenkoff, M., Huang, S., McCain, M., Keenan, A., Rathi, A., Whitney, H., Farina, A., ... Stern, M. (2026, December 10). What half a million people want from AI. The Anthropic Institute.",
+      "source_type": "Estudio cualitativo-cuantitativo masivo de entrevistas",
+      "authority_level": "industry_research",
+      "macro_axis": "Bienestar, Percepción Ciudadana y Sociedad",
+      "provenance": "Archivo PDF suministrado en el repositorio controlado '0. Reports 2026-2027 IA'.",
+      "scope": {
+        "purpose": "Estudio masivo con 490,074 usuarios de Claude en 180 países: revela una fractura global por ingreso entre demanda de IA más segura en países ricos (32% global; r=0.886 con PIB) y mejor acceso/menor costo en países de menores ingresos como ALC y África (27% global; r=−0.894). Muestra la paradoja optimismo propio vs pesimismo social (76% reporta mejora económica propia, pero 82% ve perjuicio para otros) y prioriza educación (29%), trabajo (29%) y gobierno (27%) como áreas a transformar.",
+        "geography": "Global (180 países, desagregación por nivel de PIB y regiones incluyendo América Latina)",
+        "time": "29 septiembre – 7 octubre 2026 (contraste exploratorio con diciembre 2025)",
+        "ai_capability_focus": "Demanda ciudadana de seguridad vs acceso/asequibilidad, impactos económicos diferenciales por ocupación, ámbitos a proteger (trabajo, amistad, arte) vs transformar (educación, trabajo, gobierno)",
+        "has_empirical_data": "Sí (490,074 entrevistas vía Anthropic Interviewer; 187,098 transcripciones públicas; correlaciones PIB-seguridad r=0.886 y PIB-costo r=−0.894; 22,285 anécdotas económicas propias y 9,062 de terceros)",
+        "has_scenarios": "Parcial (visiones ciudadanas deseadas y límites normativos sobre el futuro de la IA en educación, trabajo, gobierno y arte)"
+      },
+      "file_profile": {
+        "media_type": "application/pdf",
+        "file_size_bytes": 1243127,
+        "page_count": 30,
+        "total_words": 9835,
+        "pdf_type": "born_digital"
+      },
+      "extraction": {
+        "status": "complete",
+        "method": "native_text",
+        "engine": "pdftotext (poppler 20.11.0)",
+        "ocr_used": false,
+        "quality": 0.95,
+        "non_empty_pages": 30,
+        "low_quality_page_count": 0,
+        "derived_artifact": "02_corpus/processed/pages.jsonl"
+      }
+    }
+  ],
+  "change_note": "v1.1.0: Se incorporó la base de microdatos primarios OCDE GES-AI (n=71,652; 62 países; Costa Rica n=1,000, neff=251.8) y los referentes externos AI-2027 y AI-2040.",
+  "comparability_risks": [
+    "Heterogeneidad de unidades muestrales: encuestas no probabilísticas (CEPAL-ILPES n=2,100; Anthropic Wellbeing n=2,192; Anthropic 500k n=490,074) coexisten con encuestas a grandes empleadores (WEF n>1,500), modelos econométricos (CEPAL empresas, BID, Anthropic BEA/BLS) y marcos normativos.",
+    "Asimetría geográfica: varios estudios empíricos de frontera cubren principalmente EE. UU. o países OCDE, mientras CEPAL, BID y UNESCO IESALC enfocan América Latina y el Caribe.",
+    "Desfase entre numeración física de página PDF y numeración impresa en documentos con portadillas o números romanos (ej. DOC-07 BID, DOC-14 CEPAL, DOC-20 WDR2026): se registra siempre índice físico PDF y etiqueta impresa cuando difieren."
+  ],
+  "primary_microdata_datasets": [
+    {
+      "dataset_id": "DS-GES-AI",
+      "title": "OECD Global Economic Survey on AI (GES-AI) — Microdata & Codebook",
+      "institution": "OECD (in partnership with Google and Ipsos)",
+      "reference_code": "ECO/CPE/WP1(2026)17",
+      "apa7_reference": "Filippucci, F., Gal, P., Kozluk, T., Schief, M., Unsal, F., & Cancellieri, A. (2026). AI adoption is widespread but still shallow: Evidence from a new global survey (OECD Artificial Intelligence Papers, No. 71). OECD Publishing. https://doi.org/10.1787/ab2795bf-en",
+      "files": {
+        "csv": {
+          "path": "GES-AI_11Dec2026/GES-AI_11Dec2026.csv",
+          "size_bytes": 44401843,
+          "sha256": "47aac103c505e447aa86e8de9a42b82aad86ecdf53c286186a286e13c5d5bc49"
+        },
+        "dta": {
+          "path": "GES-AI_11Dec2026/GES-AI_11Dec2026.dta",
+          "size_bytes": 5853614,
+          "sha256": "34f1028f012cf336b23bbb8116fe4d40396cc147be2976b9e44a3c51aa0a4181"
+        },
+        "codebook_pdf": {
+          "path": "GES-AI_11Dec2026/GES-AI_11Dec2026_codebook.pdf",
+          "size_bytes": 241322,
+          "sha256": "667abd830d25e08daf988db24a77576f79cd1a4e5b4d30ddd7ce11a7d7ced9b2"
+        }
+      },
+      "respondents": 71652,
+      "countries": 62,
+      "lac_countries": [
+        "Argentina",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Costa Rica",
+        "Mexico",
+        "Peru"
+      ],
+      "costa_rica_n": 1000,
+      "costa_rica_neff_kish": 251.8,
+      "omitted_questions_per_codebook": [
+        "Q7",
+        "Q7a",
+        "Q9",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q13_x",
+        "Q13_1"
+      ],
+      "methodological_warnings": [
+        "Las filas 1 y 2 del CSV corresponden a nombres y etiquetas de variables; los respondientes inician en la fila 3.",
+        "Uso obligatorio de la variable 'weights' para estimaciones poblacionales.",
+        "En ALC, Brasil (neff=98.7) y Perú (neff=78.1) presentan tamaño muestral efectivo Kish < 100 según advertencia de la Sección 4 del Codebook.",
+        "La muestra de Costa Rica es panel online ponderado (96.5% reporta internet en hogar), por lo que refleja principalmente población conectada."
+      ]
+    }
+  ]
+}

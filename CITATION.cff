@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Si utiliza los datos, scripts o análisis de este repositorio, por favor cítelo de la siguiente manera."
+title: "Costa Rica frente a la inteligencia artificial (2030–2040): Análisis prospectivo mixto e interactivo y repositorio bibliográfico"
+version: "3.6.0"
+date-released: "2026-12-17"
+type: dataset
+authors:
+  - family-names: "Gómez Meléndez"
+    given-names: "Agustín"
+    affiliation: "Centro de Investigación Observatorio del Desarrollo (CIOdD), Universidad de Costa Rica (UCR)"
+repository-code: "https://github.com/agmelendez/ia-2030-costarica"
+url: "https://agmelendez.github.io/ia-2030-costarica/"
+license: "CC-BY-4.0"
+keywords:
+  - "inteligencia artificial"
+  - "Costa Rica"
+  - "prospectiva"
+  - "capital humano"
+  - "MICMAC"
+  - "investigación reproducible"
+  - "América Latina"
+  - "OCDE"
+abstract: >-
+  Plataforma interactiva y paquete científico reproducible que articula 28 fuentes
+  internacionales, regionales y longitudinales (22 informes PDF y 6 acervos
+  estructurados: OCDE PISA 2018-2025, OCDE Education at a Glance 2026, EF EPI
+  2011-2026, WEF Future of Jobs 2023-2027, PNUD AILA Costa Rica 2026 y OMPI
+  Global Innovation Index 2011-2026) junto con estadísticas nacionales oficiales
+  (INEC, MICITT, PROSIC-UCR) y microdatos ponderados OCDE GES-AI para construir
+  un análisis prospectivo mixto de Costa Rica hacia 2030 y 2040.

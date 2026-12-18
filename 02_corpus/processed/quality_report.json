@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-12-17T09:04:32",
+  "corpus_size": 22,
+  "total_pages": 1628,
+  "total_words": 670128,
+  "profile_distribution": {
+    "digital": 22,
+    "hybrid": 0,
+    "scanned": 0,
+    "empty": 0
+  },
+  "mean_extraction_quality": 0.929,
+  "documents_below_0_80": [],
+  "documents": [
+    {
+      "document_id": "DOC-01",
+      "filename": "880142bc-en.pdf",
+      "page_count": 14,
+      "total_words": 7371,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-02",
+      "filename": "Anthropic Economic Index report- Cadences.pdf",
+      "page_count": 33,
+      "total_words": 7960,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-03",
+      "filename": "Anthropic Economic Index report- Undercurrents.pdf",
+      "page_count": 17,
+      "total_words": 11582,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-04",
+      "filename": "Anthropic’s Advanced AI Framework .pdf",
+      "page_count": 19,
+      "total_words": 5357,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-05",
+      "filename": "Appendix to “Anthropic Economic Index report- Undercurrents”.pdf",
+      "page_count": 19,
+      "total_words": 6823,
+      "profile_type": "digital",
+      "average_quality": 0.942,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-06",
+      "filename": "CLAUDE Wellbeing and AI use  a study of 2000 Claude users.pdf",
+      "page_count": 47,
+      "total_words": 15109,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-07",
+      "filename": "De-la-digitalizacion-a-la-inteligencia-artificial-como-transformar-las-promesas-en-productividad.pdf",
+      "page_count": 422,
+      "total_words": 168836,
+      "profile_type": "digital",
+      "average_quality": 0.918,
+      "low_quality_page_count": 14
+    },
+    {
+      "document_id": "DOC-08",
+      "filename": "Enterprise AI Strategy, Governance and Transformation.pdf",
+      "page_count": 50,
+      "total_words": 9082,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-09",
+      "filename": "Estándares Iberoamericanos sobre el uso de Datos Personales en Sistemas de Inteligencia Artificial.pdf",
+      "page_count": 27,
+      "total_words": 11730,
+      "profile_type": "digital",
+      "average_quality": 0.904,
+      "low_quality_page_count": 1
+    },
+    {
+      "document_id": "DOC-10",
+      "filename": "file_626F5AEF-1201-448C-88FE-FCCFB040EBE7.pdf",
+      "page_count": 75,
+      "total_words": 31596,
+      "profile_type": "digital",
+      "average_quality": 0.942,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-11",
+      "filename": "FUTURES OF AI Scenarios Report.pdf",
+      "page_count": 41,
+      "total_words": 9041,
+      "profile_type": "digital",
+      "average_quality": 0.823,
+      "low_quality_page_count": 5
+    },
+    {
+      "document_id": "DOC-12",
+      "filename": "Guía para la adopción ética de la inteligencia artificial en la  Administraciones públicas.pdf",
+      "page_count": 50,
+      "total_words": 15309,
+      "profile_type": "digital",
+      "average_quality": 0.925,
+      "low_quality_page_count": 1
+    },
+    {
+      "document_id": "DOC-13",
+      "filename": "inference-energy-and-water-use.pdf",
+      "page_count": 18,
+      "total_words": 8437,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-14",
+      "filename": "Inteligencia artificial y prospectiva en la  gestión pública de  América Latina  y el Caribe.pdf",
+      "page_count": 97,
+      "total_words": 39687,
+      "profile_type": "digital",
+      "average_quality": 0.88,
+      "low_quality_page_count": 7
+    },
+    {
+      "document_id": "DOC-15",
+      "filename": "Marco de Aseguramiento de la Calidad de las Estadísticas y los Datos.pdf",
+      "page_count": 53,
+      "total_words": 21116,
+      "profile_type": "digital",
+      "average_quality": 0.929,
+      "low_quality_page_count": 1
+    },
+    {
+      "document_id": "DOC-16",
+      "filename": "Seis pilares para la transformación digital de la educación.pdf",
+      "page_count": 28,
+      "total_words": 11332,
+      "profile_type": "digital",
+      "average_quality": 0.934,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-17",
+      "filename": "The OECD.AI Index Technical paper.pdf",
+      "page_count": 56,
+      "total_words": 18633,
+      "profile_type": "digital",
+      "average_quality": 0.945,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-18",
+      "filename": "Una mirada sobre la educación superior en América Latina y el Caribe.pdf",
+      "page_count": 53,
+      "total_words": 26757,
+      "profile_type": "digital",
+      "average_quality": 0.944,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-19",
+      "filename": "Unesco recomendaciones educacion.pdf",
+      "page_count": 65,
+      "total_words": 26012,
+      "profile_type": "digital",
+      "average_quality": 0.918,
+      "low_quality_page_count": 3
+    },
+    {
+      "document_id": "DOC-20",
+      "filename": "WDR2026 Promesa de la IA.pdf",
+      "page_count": 69,
+      "total_words": 31446,
+      "profile_type": "digital",
+      "average_quality": 0.877,
+      "low_quality_page_count": 5
+    },
+    {
+      "document_id": "DOC-21",
+      "filename": "WEF_Future_of_Jobs_Report_2027.pdf",
+      "page_count": 345,
+      "total_words": 177077,
+      "profile_type": "digital",
+      "average_quality": 0.947,
+      "low_quality_page_count": 0
+    },
+    {
+      "document_id": "DOC-22",
+      "filename": "What half a million people want from AI.pdf",
+      "page_count": 30,
+      "total_words": 9835,
+      "profile_type": "digital",
+      "average_quality": 0.95,
+      "low_quality_page_count": 0
+    }
+  ]
+}
